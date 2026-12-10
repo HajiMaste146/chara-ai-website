@@ -42,6 +42,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .feature-icon { @apply flex h-9 w-9 items-center justify-center rounded-md border border-gold-border/30 bg-surface-container-high text-[18px] text-gold-mid md:h-12 md:w-12 md:text-headline-md; }
   .feature-title { @apply font-headline text-[15px] font-semibold leading-snug text-on-surface sm:text-lg lg:text-headline-md; }
   .feature-copy { @apply font-body text-[12.5px] leading-relaxed text-on-surface-muted sm:text-sm lg:text-body-md; }
+  .api-guide-grid { @apply grid grid-cols-1 gap-3 md:grid-cols-3 md:gap-gutter-lg; }
+  .api-guide-card { @apply flex min-w-0 flex-col items-start gap-3 rounded-2xl border border-gold-border/25 bg-surface-container p-5 sm:p-6; }
+  .api-guide-number { @apply flex h-10 w-10 items-center justify-center rounded-full border border-gold-border/40 bg-surface-container-high font-headline text-title-lg text-gold-light; }
   .economy-card { @apply flex h-auto min-h-[260px] w-[76%] max-w-[265px] shrink-0 snap-start flex-col justify-between items-start gap-2 rounded-2xl border border-gold-border/25 bg-surface-container p-4 md:h-full md:min-h-0 md:w-auto md:max-w-none md:gap-4 md:rounded-lg md:p-6 lg:p-7; }
   .economy-card-pro { @apply border-gold-border/55 bg-gradient-to-b from-surface-container-high to-surface-container; }
   .economy-icon { @apply flex h-9 w-9 items-center justify-center rounded-full border border-gold-border/30 bg-surface-container-high text-[18px] text-gold-mid md:h-11 md:w-11 md:text-title-lg; }

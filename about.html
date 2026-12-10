@@ -4,25 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0B0B0D">
-    <meta name="description" content="Kenali arsitektur local-first Chara AI: SQLite terenkripsi, isolasi memori per karakter dan persona, BYOK Gemini, serta Android Keystore.">
+    <meta name="description" content="Kenali Chara AI: cerita dan ingatan tersimpan di perangkat, pilihan layanan AI, serta cara mencadangkan dan memindahkan data.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Chara AI">
-    <meta property="og:title" content="Tentang Chara AI &amp; Arsitektur Lokal">
-    <meta property="og:description" content="Pelajari penyimpanan lokal, isolasi memori, BYOK, Android Keystore, backup JSON, dan kendali pengguna di Chara AI.">
+    <meta property="og:title" content="Tentang Chara AI">
+    <meta property="og:description" content="Pelajari cara Chara AI menyimpan cerita di perangkat, mengatur ingatan, dan membantu memindahkan data.">
     <meta property="og:image" content="./assets/og-card.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Chara AI — Character + Roleplay + AI; Local-First, BYOK, Privacy-Focused">
+    <meta property="og:image:alt" content="Chara AI — cerita karakter dan asisten AI untuk Android">
     <meta property="og:locale" content="id_ID">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Tentang Chara AI &amp; Arsitektur Lokal">
-    <meta name="twitter:description" content="Pelajari penyimpanan lokal, isolasi memori, BYOK, Android Keystore, backup JSON, dan kendali pengguna di Chara AI.">
+    <meta name="twitter:title" content="Tentang Chara AI">
+    <meta name="twitter:description" content="Pelajari cara Chara AI menyimpan cerita di perangkat, mengatur ingatan, dan membantu memindahkan data.">
     <meta name="twitter:image" content="./assets/og-card.png">
     <link rel="icon" type="image/png" href="./assets/logo-chara-ai.png">
     <link rel="apple-touch-icon" href="./assets/logo-chara-ai.png">
     <link rel="manifest" href="./site.webmanifest">
     <script type="module" src="./src/scripts/main.js"></script>
-    <title>Tentang Chara AI &amp; Arsitektur Lokal</title>
+    <title>Tentang Chara AI</title>
   </head>
   <body data-page="about" class="min-h-screen bg-surface text-on-surface font-body antialiased">
     <header id="top" class="legal-header">
@@ -38,7 +38,7 @@
           </div>
         </div>
         <nav class="legal-nav" aria-label="Navigasi dokumen" data-i18n-aria="legal_nav">
-          <a href="./about.html" class="legal-tab is-active" aria-current="page" data-i18n="legal_about">Tentang &amp; Arsitektur Lokal</a>
+          <a href="./about.html" class="legal-tab is-active" aria-current="page" data-i18n="legal_about">Tentang Chara AI</a>
           <a href="./privacy.html" class="legal-tab" data-i18n="legal_privacy">Kebijakan Privasi</a>
           <a href="./terms.html" class="legal-tab" data-i18n="legal_terms">Ketentuan Layanan</a>
         </nav>
@@ -51,9 +51,9 @@
           <h2 id="toc-heading" class="legal-toc-heading" data-i18n="legal_toc">Daftar isi</h2>
           <nav aria-label="Daftar isi" data-i18n-aria="legal_toc">
             <a href="#overview" data-i18n="about_toc_intro">Gambaran umum</a>
-            <a href="#local-storage" data-i18n="about_s1_title">1. Penyimpanan 100% Local-First</a>
-            <a href="#memory-isolation" data-i18n="about_s2_title">2. Isolasi Memori Ketat</a>
-            <a href="#byok-keystore" data-i18n="about_s3_title">3. BYOK &amp; Android Keystore</a>
+            <a href="#local-storage" data-i18n="about_s1_title">1. Cerita dan Data Tetap di Perangkat</a>
+            <a href="#memory-isolation" data-i18n="about_s2_title">2. Ingatan Mengikuti Ceritamu</a>
+            <a href="#ai-provider" data-i18n="about_s3_title">3. Pilih dan Hubungkan Layanan AI</a>
             <a href="#user-control" data-i18n="about_s4_title">4. Kontrol Pengguna</a>
           </nav>
         </aside>
@@ -61,25 +61,25 @@
         <article class="legal-document-card">
           <header class="legal-document-heading" id="overview">
             <span class="legal-date" data-i18n="legal_effective">Berlaku sejak 10 Desember 2026</span>
-            <h1 data-i18n="about_heading">Tentang Chara AI &amp; Arsitektur Local-First</h1>
-            <p data-i18n="about_intro">Chara AI (Character + Roleplay + AI) adalah aplikasi Android untuk roleplay karakter dan asisten percakapan AI. Aplikasi ini dirancang agar cerita, karakter, dan persona tetap berada dalam kendali pengguna.</p>
+            <h1 data-i18n="about_heading">Tentang Chara AI</h1>
+            <p data-i18n="about_intro">Chara AI adalah aplikasi Android untuk membuat karakter, bermain cerita, dan menggunakan asisten AI. Kami ingin kamu tetap bebas mengatur pengalaman dan data ceritamu.</p>
           </header>
 
           <section class="legal-section" id="local-storage">
-            <h2 data-i18n="about_s1_title">1. Penyimpanan 100% Local-First</h2>
-            <p data-i18n="about_s1_body">Riwayat percakapan, profil karakter, persona, dan ringkasan memori disimpan dalam database SQLite terenkripsi di perangkat. Developer tidak mengoperasikan server untuk menyimpan data percakapan. Pengguna dapat mengekspor dan mengimpor backup JSON secara lokal. File hasil ekspor dapat berisi informasi sensitif; simpan dan pindahkan dengan aman.</p>
+            <h2 data-i18n="about_s1_title">1. Cerita dan Data Tetap di Perangkat</h2>
+            <p data-i18n="about_s1_body">Riwayat obrolan, karakter, Persona, dan ingatan tersimpan langsung di HP-mu. Chara AI tidak menyimpan isi obrolan di server milik developer. Kamu dapat membuat berkas cadangan lalu memulihkannya di perangkat lain. Berkas cadangan bisa berisi informasi pribadi, jadi simpan dan bagikan dengan hati-hati.</p>
           </section>
           <section class="legal-section" id="memory-isolation">
-            <h2 data-i18n="about_s2_title">2. Isolasi Memori Ketat (character_id, persona_id)</h2>
-            <p data-i18n="about_s2_body">Setiap riwayat dan ringkasan memori terkait dengan pasangan ID karakter dan persona. Saat persona atau karakter berganti, konteks percakapan pasangan lain tetap terpisah agar cerita tidak tercampur.</p>
+            <h2 data-i18n="about_s2_title">2. Ingatan Mengikuti Ceritamu</h2>
+            <p data-i18n="about_s2_body">Setiap karakter dan Persona memiliki obrolan serta ingatan sendiri. Saat kamu berganti karakter atau Persona, cerita yang berbeda tetap terpisah agar tidak tercampur.</p>
           </section>
-          <section class="legal-section" id="byok-keystore">
-            <h2 data-i18n="about_s3_title">3. BYOK &amp; Android Keystore</h2>
-            <p data-i18n="about_s3_body">BYOK (Bring Your Own Key) berarti pengguna menghubungkan API key Google Gemini miliknya sendiri. Key disimpan terenkripsi melalui Android Keystore; dukungan perlindungan perangkat keras bergantung pada perangkat. Saat pesan dikirim, permintaan AI dikirim langsung melalui HTTPS dari perangkat ke layanan AI yang dipilih, tanpa server perantara Chara AI. Ketentuan layanan penyedia tetap berlaku.</p>
+          <section class="legal-section" id="ai-provider">
+            <h2 data-i18n="about_s3_title">3. Pilih dan Hubungkan Layanan AI</h2>
+            <p data-i18n="about_s3_body">Kamu dapat memasukkan API Key dari Google Gemini, OpenRouter, atau penyedia lain yang tersedia. API Key disimpan di perangkat. Saat mengirim pesan, isi yang diperlukan untuk membuat jawaban dikirim langsung ke layanan AI pilihanmu, tanpa melewati server penyimpanan Chara AI. Aturan dan cara layanan tersebut menangani data tetap berlaku.</p>
           </section>
           <section class="legal-section" id="user-control">
-            <h2 data-i18n="about_s4_title">4. Kontrol Pengguna &amp; Dukungan Dwibahasa</h2>
-            <p data-i18n="about_s4_body">Pengguna dapat mengatur First Message, Memory, dan Aturan Karakter, atau memakai mode asisten AI serbaguna. Antarmuka tersedia dalam Bahasa Indonesia dan Inggris. Backup JSON membantu memindahkan data yang didukung; pengguna dapat menghapus riwayat atau memakai Reset Seluruh Data Lokal dari dalam aplikasi.</p>
+            <h2 data-i18n="about_s4_title">4. Atur Karakter, Persona, dan Data</h2>
+            <p data-i18n="about_s4_body">Atur kepribadian, pesan pembuka, aturan karakter, dan Persona-mu, atau pilih asisten AI serbaguna. Chara AI tersedia dalam Bahasa Indonesia dan English. Gunakan Ekspor Cadangan dan Pulihkan Cadangan untuk memindahkan data yang didukung, atau hapus data dari dalam aplikasi.</p>
           </section>
           <a href="#top" class="legal-back-top" data-i18n="legal_back_top">Kembali ke atas</a>
         </article>
@@ -93,7 +93,7 @@
           <span class="font-headline text-title-lg text-on-surface">Chara AI</span>
         </a>
         <div class="legal-footer-links">
-          <a href="./about.html" data-i18n="legal_about">Tentang &amp; Arsitektur Lokal</a>
+          <a href="./about.html" data-i18n="legal_about">Tentang Chara AI</a>
           <a href="./privacy.html" data-i18n="legal_privacy">Kebijakan Privasi</a>
           <a href="./terms.html" data-i18n="legal_terms">Ketentuan Layanan</a>
           <a href="./app-ads.txt">app-ads.txt</a>

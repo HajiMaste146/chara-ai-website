@@ -3,6 +3,7 @@
 ## Rencana
 
 - [Ringkasan gabungan PHASE 01–09 — plan 1](<PHASE 01-09 plan 1.md>)
+- [Laporan PHASE 10](PHASE_10.md) — pembaruan copy, fitur, panduan API Key, dan isi Paket Pro.
 
 ## Deployment
 

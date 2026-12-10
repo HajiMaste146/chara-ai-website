@@ -27,6 +27,7 @@ Status mengikuti indeks arsip [`plans/v1/README.md`](plans/v1/README.md). Setiap
 | [PHASE 07](plans/v1/PHASE_07.md) | Done | Penyempurnaan Hero mobile |
 | [PHASE 08](plans/v1/PHASE_08.md) | Done | Carousel swipe dan skala mobile |
 | [PHASE 09](plans/v1/PHASE_09.md) | Done | Proporsi kartu, FAQ, footer dan Hero |
+| [PHASE 10](PHASE_10.md) | Done | Copy ramah pengguna, enam kelompok fitur, panduan API Key, dan penawaran Koin/Pro |
 
 ## Ringkasan per phase
 
@@ -83,4 +84,10 @@ Status mengikuti indeks arsip [`plans/v1/README.md`](plans/v1/README.md). Setiap
 - **Tujuan:** merapikan layering mockup, tinggi kartu, FAQ, CTA penutup dan footer mobile.
 - **Perubahan kunci:** `index.html`, `src/styles/input.css`, `src/scripts/main.js`, `src/scripts/i18n.js`; pagination dots, kartu carousel setinggi/selebar seragam, FAQ ringkas, footer grid mobile.
 - **Audit/build:** responsivitas 360px, 768px, 1440px ID/EN tanpa overflow; `npm run build` berhasil (exit code 0). Metadata phase menyebut status `Done`, sementara approval masih `pending`.
+
+### PHASE 10 — Copy ramah pengguna dan fitur lengkap
+
+- **Tujuan:** menjelaskan manfaat Chara AI dengan bahasa yang mudah dipahami pengunjung baru dan melengkapi konten landing page.
+- **Perubahan kunci:** enam kelompok fitur, panduan tiga langkah API Key, penawaran 20 Koin gratis, iklan opsional, Paket Pro Rp15.000/2 Minggu, delapan FAQ, serta penyelarasan halaman Tentang, Privasi, dan Ketentuan.
+- **Audit/build:** hasil build, sinkronisasi kamus ID/EN, dan pemeriksaan tampilan dicatat dalam [laporan PHASE 10](PHASE_10.md).
 

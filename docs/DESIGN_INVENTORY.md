@@ -15,10 +15,11 @@ Ekspor terdiri dari dua file HTML mandiri tanpa stylesheet, script, font, atau g
 
 1. Sticky navigation dengan brand, tautan section, switch bahasa, CTA unduh.
 2. Hero dua kolom: badge local-first, judul dan CTA, trust row, dua mockup Android.
-3. Bento grid empat kartu fitur: roleplay karakter/persona, memori terisolasi, penyimpanan lokal terenkripsi, BYOK Gemini.
-4. Coins & Pro: kartu koin gratis/iklan berhadiah dan keanggotaan Pro.
-5. FAQ berbentuk disclosure.
-6. Footer brand, tautan produk, dan tautan legal.
+3. Enam kartu fitur: pembuatan karakter dan asisten AI, katalog komunitas, ingatan yang dapat dikunci, pilihan layanan AI, data di perangkat dan cadangan, serta Mode Gelap dan dua bahasa.
+4. Panduan visual tiga langkah untuk membuat dan memasukkan API Key.
+5. Koin dan Paket Pro: bonus awal, iklan video pilihan, serta akses tanpa batas dan bebas iklan.
+6. FAQ berbentuk disclosure untuk privasi, katalog, ingatan, API Key, Koin/Pro, dan pemindahan data.
+7. Footer brand, tautan produk, dan tautan legal.
 
 ## Tipografi dan warna
 

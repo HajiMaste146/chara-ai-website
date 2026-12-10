@@ -94,12 +94,16 @@ document.querySelectorAll('[data-carousel]').forEach((carousel) => {
 
   const cards = [...carousel.children];
   const dots = [...group.querySelectorAll('.carousel-dot')];
+  if (!cards.length || !dots.length) return;
   let scrollFrame = 0;
 
   function updateActiveDot() {
-    const gap = Number.parseFloat(getComputedStyle(carousel).columnGap) || 0;
-    const cardWidth = cards[0]?.getBoundingClientRect().width || 1;
-    const activeIndex = Math.min(dots.length - 1, Math.round(carousel.scrollLeft / (cardWidth + gap)));
+    const carouselLeft = carousel.getBoundingClientRect().left + (Number.parseFloat(getComputedStyle(carousel).paddingLeft) || 0);
+    const activeIndex = cards.reduce((closestIndex, card, index) => {
+      const closestDistance = Math.abs(cards[closestIndex].getBoundingClientRect().left - carouselLeft);
+      const distance = Math.abs(card.getBoundingClientRect().left - carouselLeft);
+      return distance < closestDistance ? index : closestIndex;
+    }, 0);
     dots.forEach((dot, index) => {
       const active = index === activeIndex;
       dot.classList.toggle('is-active', active);
@@ -115,6 +119,7 @@ document.querySelectorAll('[data-carousel]').forEach((carousel) => {
       updateActiveDot();
     });
   }, { passive: true });
+  window.addEventListener('resize', updateActiveDot);
 
   group.addEventListener('click', (event) => {
     const dot = event.target.closest('.carousel-dot');
