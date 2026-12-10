@@ -1,0 +1,7 @@
+node_modules/
+dist/
+Design/_extracted/
+.env*
+.DS_Store
+npm-debug.log*
+src/styles/generated.css

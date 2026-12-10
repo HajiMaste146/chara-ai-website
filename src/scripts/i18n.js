@@ -1,0 +1,181 @@
+export const STORAGE_KEY = 'chara_ai_lang';
+
+export const translations = {
+  id: {
+    page_title: 'Chara AI — Roleplay Karakter AI Privat untuk Android',
+    language_group: 'Pilih bahasa',
+    brand_home: 'Chara AI — kembali ke beranda',
+    nav_primary: 'Navigasi utama',
+    nav_mobile: 'Navigasi seluler',
+    nav_features: 'Fitur',
+    nav_coins: 'Koin & Pro',
+    nav_faq: 'FAQ',
+    nav_about: 'Tentang',
+    nav_download: 'Unduh di Google Play',
+    menu_open: 'Buka menu',
+    menu_close: 'Tutup menu',
+    hero_badge: 'Roleplay AI & asisten pintar untuk Android',
+    hero_title: 'Hidupkan karakter. Kendalikan ceritamu. Jaga privasimu.',
+    hero_subtitle: 'Chara AI menggabungkan roleplay karakter dan asisten AI dalam satu aplikasi Android. Karakter, persona, dan percakapan tersimpan lokal di perangkat, sementara model AI memakai API key Gemini milikmu sendiri.',
+    cta_play: 'Unduh di Google Play',
+    cta_architecture: 'Arsitektur & Privasi',
+    play_note: 'Tautan Google Play akan tersedia saat aplikasi diluncurkan.',
+    trust_sqlite: 'SQLite lokal',
+    trust_keystore: 'Enkripsi Keystore',
+    trust_memory: 'Memori terisolasi',
+    trust_label: 'Pilar privasi Chara AI',
+    mockup_label: 'Pratinjau layar aplikasi Chara AI',
+    features_eyebrow: 'Dirancang untuk rasa aman dan cerita yang mendalam',
+    features_heading: 'Cerita dan kendali tetap di tanganmu',
+    features_intro: 'Dari penyimpanan lokal sampai memori per persona, setiap bagian Chara AI dibuat agar pengalaman AI terasa personal tanpa melepas kendali atas datamu.',
+    feature_local_title: 'Arsitektur Local-First & Backup JSON',
+    feature_local_desc: 'Percakapan, karakter, persona, dan ringkasan memori tersimpan di database SQLite pada perangkatmu, bukan di server penyimpanan developer. Ekspor atau impor backup JSON terstruktur saat kamu membutuhkannya.',
+    feature_memory_title: 'Isolasi Memori Ketat (Karakter × Persona)',
+    feature_memory_desc: 'Setiap pasangan karakter dan persona memiliki riwayat serta ringkasan memori sendiri. Konteks satu cerita tetap terpisah dan tidak terbawa ke cerita lain.',
+    feature_byok_title: 'BYOK & Enkripsi Android Keystore',
+    feature_byok_desc: 'Hubungkan API key Gemini milikmu. Key disimpan terenkripsi melalui Android Keystore di perangkat, dan permintaan AI dikirim langsung ke penyedia model tanpa server perantara Chara AI.',
+    feature_roleplay_title: 'Roleplay Karakter & Asisten AI',
+    feature_roleplay_desc: 'Atur First Message, Memory, dan Aturan Karakter untuk roleplay yang konsisten, atau gunakan mode asisten AI serbaguna. Antarmuka tersedia dalam Bahasa Indonesia dan English.',
+    coins_eyebrow: 'Pilihan yang transparan',
+    coins_heading: 'Mulai gratis. Pilih cara lanjutmu.',
+    coins_intro: 'Koin dan Pro mengatur kuota akses fitur di aplikasi Chara AI. Keduanya terpisah dari kuota maupun biaya API key BYOK yang ditentukan penyedia model.',
+    coins_starter_label: 'Saldo awal',
+    coins_starter_title: '15 Koin Gratis',
+    coins_starter_desc: 'Pengguna baru mendapatkan 15 Koin untuk mulai mencoba. Satu pesan AI memakai satu koin; koin hanya dipotong setelah balasan AI berhasil diterima.',
+    coins_reward_label: 'Video berhadiah',
+    coins_reward_title: 'Koin Gratis (+10 Koin)',
+    coins_reward_desc: 'Tambahkan 10 Koin dengan menonton video iklan singkat opsional melalui Google AdMob Rewarded.',
+    coins_pro_label: 'Akses premium',
+    coins_pro_title: 'Pro Membership',
+    coins_pro_price: 'Rp15.000 / 2 Minggu',
+    coins_pro_unlimited: 'Pesan AI tanpa batas selama 14 hari',
+    coins_pro_desc: 'Pembelian diproses melalui Google Play Billing. Periksa detail penawaran di aplikasi sebelum membeli.',
+    coins_note: 'Koin dan Pro hanya mengatur akses fitur di Chara AI, bukan kuota API Gemini. Penggunaan API key pribadi dapat tunduk pada batas dan biaya dari penyedia model.',
+    faq_eyebrow: 'Jawaban yang kamu cari',
+    faq_heading: 'Pertanyaan yang sering diajukan',
+    faq_intro: 'Kenali cara kerja penyimpanan lokal, privasi, BYOK, dan pilihan akses di Chara AI.',
+    faq_q1: 'Apa itu Chara AI?',
+    faq_a1: 'Chara AI adalah aplikasi Android untuk roleplay karakter dan asisten chat AI. Kamu dapat membuat karakter dan persona, mengatur konteks cerita, serta memakai model AI dengan API key milikmu sendiri.',
+    faq_q2: 'Apakah riwayat chat dan karakter saya disimpan di server developer?',
+    faq_a2: 'Tidak. Karakter, persona, dan riwayat chat disimpan di database SQLite lokal pada perangkat. Permintaan AI dikirim langsung dari perangkat ke penyedia model yang kamu pilih; Chara AI tidak menyediakan server perantara untuk menyimpan percakapan.',
+    faq_q3: 'Bagaimana cara kerja BYOK dan keamanan API key saya?',
+    faq_a3: 'BYOK berarti kamu menghubungkan API key Gemini milikmu sendiri. Aplikasi menyimpan key secara terenkripsi menggunakan Android Keystore pada perangkat, lalu mengirim permintaan langsung ke endpoint Gemini melalui HTTPS. Jangan bagikan API key kepada orang lain.',
+    faq_q4: 'Bagaimana sistem Koin gratis dan Pro Membership 14 hari bekerja?',
+    faq_a4: 'Pengguna baru mendapat 15 Koin. Satu pesan AI memakai satu koin setelah balasan berhasil diterima. Kamu dapat memperoleh +10 Koin dengan menonton video rewarded opsional, atau membeli Pro seharga Rp15.000 untuk akses pesan AI tanpa batas selama 14 hari. Biaya penggunaan API key BYOK terpisah.',
+    faq_q5: 'Apakah memori antar karakter dan antar persona terpisah?',
+    faq_a5: 'Ya. Riwayat dan ringkasan memori terikat pada pasangan karakter × persona, sehingga konteks cerita satu pasangan tidak tercampur dengan pasangan lainnya.',
+    faq_q6: 'Bagaimana cara memindahkan data saya jika berganti perangkat?',
+    faq_a6: 'Gunakan fitur ekspor backup JSON di aplikasi untuk menyimpan karakter, persona, dan data percakapan yang didukung. Pindahkan file backup dengan aman lalu impor di perangkat baru. API key sebaiknya dimasukkan kembali secara terpisah.',
+    footer_brand: 'Character + Roleplay + AI. Ruang privat untuk cerita karakter dan bantuan AI di Android.',
+    footer_product: 'Jelajahi',
+    footer_legal: 'Informasi',
+    footer_architecture: 'Arsitektur lokal',
+    footer_privacy: 'Kebijakan Privasi',
+    footer_terms: 'Ketentuan Layanan',
+    footer_copyright: '© 2026 Chara AI. Hak cipta dilindungi.',
+    footer_support: 'Dukungan: informasi kontak resmi akan diumumkan.',
+  },
+  en: {
+    page_title: 'Chara AI — Private AI Character Roleplay for Android',
+    language_group: 'Choose language',
+    brand_home: 'Chara AI — back to home',
+    nav_primary: 'Primary navigation',
+    nav_mobile: 'Mobile navigation',
+    nav_features: 'Features',
+    nav_coins: 'Coins & Pro',
+    nav_faq: 'FAQ',
+    nav_about: 'About',
+    nav_download: 'Get it on Google Play',
+    menu_open: 'Open menu',
+    menu_close: 'Close menu',
+    hero_badge: 'AI roleplay & smart assistant for Android',
+    hero_title: 'Bring characters to life. Shape your story. Keep your privacy.',
+    hero_subtitle: 'Chara AI brings character roleplay and an AI assistant together in one Android app. Characters, personas, and conversations stay on your device, while AI models use your own Gemini API key.',
+    cta_play: 'Get it on Google Play',
+    cta_architecture: 'Architecture & Privacy',
+    play_note: 'The Google Play link will be available when the app launches.',
+    trust_sqlite: 'Local SQLite',
+    trust_keystore: 'Keystore encryption',
+    trust_memory: 'Isolated memory',
+    trust_label: 'Chara AI privacy pillars',
+    mockup_label: 'Preview of Chara AI app screens',
+    features_eyebrow: 'Built for peace of mind and deeper stories',
+    features_heading: 'Your stories and choices stay yours',
+    features_intro: 'From on-device storage to persona-specific memory, Chara AI is designed to make AI feel personal while keeping you in control of your data.',
+    feature_local_title: 'Local-First Architecture & JSON Backup',
+    feature_local_desc: 'Conversations, characters, personas, and memory summaries are stored in SQLite on your device, not on developer storage servers. Export or import a structured JSON backup whenever you need it.',
+    feature_memory_title: 'Strict Memory Isolation (Character × Persona)',
+    feature_memory_desc: 'Every character and persona pair has its own conversation history and memory summary. The context of one story stays separate from every other story.',
+    feature_byok_title: 'BYOK & Android Keystore Encryption',
+    feature_byok_desc: 'Connect your own Gemini API key. It is stored encrypted with Android Keystore on your device, and AI requests go directly to the model provider without a Chara AI intermediary server.',
+    feature_roleplay_title: 'Character Roleplay & AI Assistant',
+    feature_roleplay_desc: 'Set a First Message, Memory, and Character Rules for consistent roleplay, or switch to a versatile AI assistant. The interface is available in Indonesian and English.',
+    coins_eyebrow: 'Clear, flexible options',
+    coins_heading: 'Start for free. Choose how to continue.',
+    coins_intro: 'Coins and Pro control access to features inside Chara AI. They are separate from any BYOK API key quota or charges set by the model provider.',
+    coins_starter_label: 'Starting balance',
+    coins_starter_title: '15 Free Coins',
+    coins_starter_desc: 'New users receive 15 Coins to get started. One AI message uses one coin; a coin is deducted only after an AI reply is successfully received.',
+    coins_reward_label: 'Rewarded video',
+    coins_reward_title: 'Free Coins (+10 Coins)',
+    coins_reward_desc: 'Add 10 Coins by watching a short optional rewarded video served through Google AdMob.',
+    coins_pro_label: 'Premium access',
+    coins_pro_title: 'Pro Membership',
+    coins_pro_price: 'Rp15,000 / 2 Weeks',
+    coins_pro_unlimited: 'Unlimited AI messages for 14 days',
+    coins_pro_desc: 'Purchases are processed through Google Play Billing. Review the offer details in the app before buying.',
+    coins_note: 'Coins and Pro only control feature access in Chara AI; they do not cover Gemini API usage. Your personal API key may have separate provider limits and charges.',
+    faq_eyebrow: 'Here to help',
+    faq_heading: 'Frequently asked questions',
+    faq_intro: 'Learn how local storage, privacy, BYOK, and access options work in Chara AI.',
+    faq_q1: 'What is Chara AI?',
+    faq_a1: 'Chara AI is an Android app for character roleplay and AI assistant chats. Create characters and personas, shape story context, and use AI models with your own API key.',
+    faq_q2: 'Are my chat history and characters stored on developer servers?',
+    faq_a2: 'No. Characters, personas, and chat history are stored in a local SQLite database on your device. AI requests go directly from your device to the model provider you choose; Chara AI does not provide an intermediary server to store conversations.',
+    faq_q3: 'How does BYOK work, and how is my API key protected?',
+    faq_a3: 'BYOK means connecting your own Gemini API key. The app stores it encrypted with Android Keystore on your device, then sends requests directly to Gemini over HTTPS. Do not share your API key with anyone.',
+    faq_q4: 'How do free Coins and the 14-day Pro Membership work?',
+    faq_a4: 'New users receive 15 Coins. One AI message uses one coin after a reply is successfully received. Earn +10 Coins by watching an optional rewarded video, or purchase Pro for Rp15,000 to get unlimited AI messages for 14 days. BYOK API usage charges are separate.',
+    faq_q5: 'Is memory kept separate between characters and personas?',
+    faq_a5: 'Yes. Conversation history and memory summaries are tied to each character × persona pair, so one pair’s story context does not mix with another’s.',
+    faq_q6: 'How can I move my data to a new device?',
+    faq_a6: 'Use the app’s JSON backup export to save supported character, persona, and conversation data. Move the backup file securely and import it on your new device. You should enter your API key again separately.',
+    footer_brand: 'Character + Roleplay + AI. A private space for character stories and AI assistance on Android.',
+    footer_product: 'Explore',
+    footer_legal: 'Information',
+    footer_architecture: 'Local architecture',
+    footer_privacy: 'Privacy Policy',
+    footer_terms: 'Terms of Service',
+    footer_copyright: '© 2026 Chara AI. All rights reserved.',
+    footer_support: 'Support: official contact information will be announced.',
+  },
+};
+
+export function applyLanguage(language) {
+  const lang = Object.hasOwn(translations, language) ? language : 'id';
+  const dictionary = translations[lang];
+  document.documentElement.lang = lang;
+  document.title = dictionary.page_title;
+
+  document.querySelectorAll('[data-i18n]').forEach((element) => {
+    const key = element.dataset.i18n;
+    if (Object.hasOwn(dictionary, key)) element.textContent = dictionary[key];
+  });
+  document.querySelectorAll('[data-i18n-aria]').forEach((element) => {
+    const key = element.dataset.i18nAria;
+    if (Object.hasOwn(dictionary, key)) element.setAttribute('aria-label', dictionary[key]);
+  });
+
+  for (const code of ['id', 'en']) {
+    const button = document.getElementById(`lang-${code}`);
+    if (!button) continue;
+    const isActive = code === lang;
+    button.setAttribute('aria-pressed', String(isActive));
+    button.classList.toggle('is-active', isActive);
+  }
+
+  document.querySelectorAll('.faq-item').forEach((item) => {
+    item.querySelector('.faq-summary')?.setAttribute('aria-expanded', String(item.open));
+  });
+  return lang;
+}

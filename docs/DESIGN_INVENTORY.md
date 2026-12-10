@@ -1,0 +1,40 @@
+# Inventaris Desain Stitch â€” Chara AI
+
+Sumber: `Design/stitch_chara_ai_landing_page/` (folder hasil ekstrak; arsip asli tidak diubah).
+
+## Halaman dan berkas
+
+| File | Isi |
+|---|---|
+| `chara_ai_official_landing_page/code.html` | Landing page satu layar panjang, dengan navigasi, hero, showcase mockup, fitur, koin/Pro, FAQ, footer, serta switch bahasa ID/EN. |
+| `chara_ai_legal_documentation/code.html` | Dokumen kebijakan privasi, ketentuan layanan, dan arsitektur lokal dalam panel/tab. |
+
+Ekspor terdiri dari dua file HTML mandiri tanpa stylesheet, script, font, atau gambar lokal. Styling awal memakai Tailwind CDN dan konfigurasi inline. Gambar awal merujuk ke Google-hosted `lh3.googleusercontent.com/aida/...`; semua gambar dan font yang dipakai situs disalin ke `public/assets/` agar referensi produksi lokal.
+
+## Section landing page
+
+1. Sticky navigation dengan brand, tautan section, switch bahasa, CTA unduh.
+2. Hero dua kolom: badge local-first, judul dan CTA, trust row, dua mockup Android.
+3. Bento grid empat kartu fitur: roleplay karakter/persona, memori terisolasi, penyimpanan lokal terenkripsi, BYOK Gemini.
+4. Coins & Pro: kartu koin gratis/iklan berhadiah dan keanggotaan Pro.
+5. FAQ berbentuk disclosure.
+6. Footer brand, tautan produk, dan tautan legal.
+
+## Tipografi dan warna
+
+- Display/headline/title: **Plus Jakarta Sans** (600, 700, 800).
+- Body/label: **Inter** (400â€“700).
+- Ikon: **Material Symbols Outlined** (font lokal).
+- Warna dasar dari ekspor: `#0B0B0D`; surface `#141317`; surface tinggi `#1C1A21`; teks `#F5F5F7`; muted `#9E9EA7`; outline `#3A3528`.
+- Aksen Stitch diselaraskan ke tema proyek: gold `#D4AF37`, light gold `#F5D27A`, deep gold `#9E6E1E`.
+
+## Aset visual
+
+- Satu mark/logo aplikasi dan empat gambar layar produk dari ekspor (disalin ke `public/assets/`).
+- File font lokal Inter, Plus Jakarta Sans, dan Material Symbols Outlined berada di `src/assets/`, dengan definisi `@font-face` di `src/styles/fonts.css`.
+- Ikon antarmuka berupa ligature Material Symbols, bukan file ikon lokal.
+- Legal export tidak memiliki aset gambar tambahan.
+
+## Komponen dan token layout
+
+Header glassmorphic sticky, badge status, tombol utama/sekunder, kartu elevated, grid bento asimetris, dua kartu pricing, disclosure FAQ, serta footer minimal. Token sudut 8â€“28 px, gutter 4â€“32 px, lebar konten max 7xl, dan jarak section 80 px.
