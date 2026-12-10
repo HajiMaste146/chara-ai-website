@@ -1,4 +1,4 @@
-# Chara AI — Ringkasan Rencana Website Phase 01–09 (Plan 1)
+# Chara AI - Ringkasan Rencana Website Phase 01-12 (Plan 1)
 
 ## Metadata & arsitektur website
 
@@ -14,20 +14,22 @@
 
 ## Indeks status
 
-Status mengikuti indeks arsip [`plans/v1/README.md`](plans/v1/README.md). Setiap phase mencatat build `npm run build` berhasil; hasil audit tambahan dijelaskan per phase di bawah.
+Catatan sumber lama merujuk indeks arsip yang tidak termasuk dokumen website yang tersedia saat konsolidasi. Status dan rincian yang tercatat pada ringkasan sumber dipertahankan; hasil PHASE 10-12 dilengkapi dari laporan phase yang dibaca.
 
 | Phase | Status | Fokus |
 |---|---|---|
-| [PHASE 01](plans/v1/PHASE_01.md) | Done | Bootstrap proyek, inventaris Stitch, Vite multi-page |
-| [PHASE 02](plans/v1/PHASE_02.md) | Done | Landing page penuh dan i18n |
-| [PHASE 03](plans/v1/PHASE_03.md) | Done | Halaman legal, `app-ads.txt` |
-| [PHASE 04](plans/v1/PHASE_04.md) | Done | SEO, OpenGraph, responsivitas dan deployment checklist |
-| [PHASE 05](plans/v1/PHASE_05.md) | Done | Logo dan screenshot asli |
-| [PHASE 06](plans/v1/PHASE_06.md) | Done | CTA APK/Play Store dan konfigurasi link |
-| [PHASE 07](plans/v1/PHASE_07.md) | Done | Penyempurnaan Hero mobile |
-| [PHASE 08](plans/v1/PHASE_08.md) | Done | Carousel swipe dan skala mobile |
-| [PHASE 09](plans/v1/PHASE_09.md) | Done | Proporsi kartu, FAQ, footer dan Hero |
-| [PHASE 10](PHASE_10.md) | Done | Copy ramah pengguna, enam kelompok fitur, panduan API Key, dan penawaran Koin/Pro |
+| PHASE 01 | Done | Bootstrap proyek, inventaris Stitch, Vite multi-page |
+| PHASE 02 | Done | Landing page penuh dan i18n |
+| PHASE 03 | Done | Halaman legal, `app-ads.txt` |
+| PHASE 04 | Done | SEO, OpenGraph, responsivitas dan deployment checklist |
+| PHASE 05 | Done | Logo dan screenshot asli |
+| PHASE 06 | Done | CTA APK/Play Store dan konfigurasi link |
+| PHASE 07 | Done | Penyempurnaan Hero mobile |
+| PHASE 08 | Done | Carousel swipe dan skala mobile |
+| PHASE 09 | Done | Proporsi kartu, FAQ, footer dan Hero |
+| PHASE 10 | Done | Copy ramah pengguna, fitur, dan panduan API Key |
+| PHASE 11 | Done | Sinkronisasi fitur dan perilaku unduhan |
+| PHASE 12 | Done | Migrasi unduhan APK ke GitHub Releases |
 
 ## Ringkasan per phase
 
@@ -89,5 +91,18 @@ Status mengikuti indeks arsip [`plans/v1/README.md`](plans/v1/README.md). Setiap
 
 - **Tujuan:** menjelaskan manfaat Chara AI dengan bahasa yang mudah dipahami pengunjung baru dan melengkapi konten landing page.
 - **Perubahan kunci:** enam kelompok fitur, panduan tiga langkah API Key, penawaran 20 Koin gratis, iklan opsional, Paket Pro Rp15.000/2 Minggu, delapan FAQ, serta penyelarasan halaman Tentang, Privasi, dan Ketentuan.
-- **Audit/build:** hasil build, sinkronisasi kamus ID/EN, dan pemeriksaan tampilan dicatat dalam [laporan PHASE 10](PHASE_10.md).
+- **Audit/build:** `npm run build` lulus (exit code 0); 169 kunci per bahasa simetris, semua atribut terjemahan HTML terpetakan, jargon terlarang dan bonus lama 15 Koin tidak ditemukan, serta tampilan ID/EN lulus pada 360, 768, dan 1440 piksel.
 
+### PHASE 11 - Sinkronisasi klaim website dengan aplikasi
+
+- Audit aplikasi mengonfirmasi karakter pribadi, mode Asisten GPT, duplikasi karakter, memori otomatis/terkunci, Gemini/OpenRouter/Groq/provider khusus, cadangan dan pemulihan lokal, serta tema Gelap/AMOLED/Terang dengan Bahasa Indonesia/English.
+- Katalog publik/komunitas tidak ditemukan; klaim berbagi publik, ulasan, pelaporan, dan pemblokiran dihapus. Aplikasi juga tidak mendukung klaim Pro bebas iklan atau penyimpanan API Key terenkripsi yang terverifikasi, sehingga janji tersebut dihapus. Website mempertahankan bonus pengguna baru 20 Koin, hadiah iklan pilihan +10 Koin, dan rincian Pro Rp15.000 / 2 minggu.
+- Perilaku tombol APK terverifikasi sebagai unduhan langsung dari Drive tanpa tab baru; tautan Play Store tetap kosong.
+- Validasi tercatat: build website lulus (exit code 0), i18n memiliki 169 kunci per bahasa dan 163 atribut terjemahan HTML terpetakan, serta 24 kombinasi bahasa/viewport lulus tanpa horizontal overflow.
+
+### PHASE 12 - Migrasi unduhan APK ke GitHub Releases
+
+- Pengaturan APK website menunjuk ke asset GitHub Release tag `v1.0.2`, `Chara-AI-v1.0.2-release.apk`; URL Play Store tetap kosong. Tombol APK mengunduh langsung tanpa membuka tab kosong.
+- `flutter build apk --release --no-pub` tercatat lulus (exit code 0); APK berukuran 68.944.700 byte dan hanya disalin di bawah output build proyek Android. SHA-256 yang tercatat adalah `96E8174CFCB8CB190C1193CDEDB68AD8097FD29ABCFC99262BB4EEE72DDF6F17`.
+- GitHub CLI belum tersedia saat pemeriksaan; URL asset publik memberi 404 sehingga unggahan rilis masih menunggu publikasi manual. URL yang dikonfigurasi tidak boleh dianggap unduhan publik terverifikasi sebelum asset diunggah dan diperiksa.
+- Validasi website tercatat: `npm run build` lulus (exit code 0); tautan konfigurasi menuju GitHub Release dan tidak ada APK yang disalin ke repositori website.

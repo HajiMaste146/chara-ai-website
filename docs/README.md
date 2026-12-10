@@ -1,24 +1,23 @@
-# Indeks Dokumentasi Website Chara AI
+# Chara AI Website Documentation
 
-## Rencana
+## Direct index
 
-- [Ringkasan gabungan PHASE 01–09 — plan 1](<PHASE 01-09 plan 1.md>)
-- [Laporan PHASE 10](PHASE_10.md) — pembaruan copy, fitur, panduan API Key, dan isi Paket Pro.
-- [Laporan PHASE 11](PHASE_11.md) — sinkronisasi klaim website dengan implementasi aplikasi dan tautan APK langsung.
-- [Laporan PHASE 12](PHASE_12.md) — migrasi unduhan APK ke GitHub Releases.
+- [PHASE 01-12 plan 1.md](<PHASE 01-12 plan 1.md>) - consolidated website phase history and implementation notes.
+- [DEPLOYMENT_CHECKLIST.md](DEPLOYMENT_CHECKLIST.md) - build, publication, and release checks.
+- [DESIGN_INVENTORY.md](DESIGN_INVENTORY.md) - source design and published asset inventory.
 
-## Deployment
+## Phase documentation rule
 
-- [Deployment checklist](DEPLOYMENT_CHECKLIST.md) — build `dist/`, publikasi HTTPS, pemeriksaan aset, Google Play Console, dan verifikasi `app-ads.txt`.
+When a new website phase is completed, summarize its decisions, changed areas, validation output, and remaining work in the active consolidated phase plan. Rename the file to cover the latest phase range; for example, update `PHASE 01-12 plan 1.md` to `PHASE 01-13 plan 1.md`. Remove the standalone `PHASE_13.md` after its information has been merged, then update this README and all links to the consolidated plan. Preserve important historical details and distinguish recorded results from validation run in the current phase.
 
-Sebelum rilis, bangun website dengan `npm run build` lalu publikasikan isi `dist/` sesuai checklist. Jangan mengganti URL resmi dengan tautan tebakan.
+Write documentation as UTF-8 without a BOM. Keep new text ASCII-safe and avoid damaged or substituted punctuation.
 
-## Memperbarui tautan APK dan Google Play
+## Build validation
 
-Edit [`src/scripts/links.js`](../src/scripts/links.js), bukan HTML:
+Run from the website project root:
 
-- Isi `APP_LINKS.apkReleaseUrl` dengan URL asset APK GitHub Releases yang sudah diterbitkan.
-- Isi `APP_LINKS.playStoreUrl` dengan URL listing Google Play resmi.
-- Pastikan asset rilis sudah tersedia sebelum mempublikasikan website. Biarkan tautan Play Store kosong sampai listing resminya tersedia.
-- Setelah perubahan, jalankan `npm run build` dan periksa kedua CTA serta output `dist/`.
+```powershell
+npm run build
+```
 
+Verify the generated `dist/` output and the official download links before publication. Do not substitute guessed URLs for missing official links.
