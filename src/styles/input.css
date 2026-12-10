@@ -17,7 +17,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .language-button.is-active { @apply border border-gold-border/30 bg-surface-container-high text-gold-light; }
   .button-primary { @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-gold-light to-gold-mid px-4 py-2.5 font-label text-label-md text-on-primary transition duration-150 hover:brightness-110 active:scale-[.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-light; }
   .button-primary-large { @apply gap-2.5 px-5 py-3.5 text-label-lg; }
-  .button-secondary { @apply border border-gold-border/40 bg-surface-container text-gold-light transition-colors hover:border-gold-border hover:bg-surface-container-high; }
+  .button-secondary { @apply inline-flex items-center justify-center border border-gold-border/40 bg-surface-container text-gold-light transition-colors hover:border-gold-border hover:bg-surface-container-high; }
   .menu-toggle { @apply inline-flex h-10 w-10 items-center justify-center rounded-full border border-gold-border/30 bg-surface-container text-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid; }
   .mobile-menu { @apply border-t border-gold-border/15 bg-surface-container/95 px-gutter-lg py-4; }
   .mobile-menu:not(.hidden) { @apply flex flex-col gap-1; }
@@ -33,14 +33,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .phone-frame img { @apply block h-full w-full rounded-[1rem] object-cover; aspect-ratio: 720 / 1640; }
   .phone-frame-secondary { @apply w-[43%] -rotate-3 opacity-85; }
   .phone-frame-primary { @apply w-[49%] rotate-2; }
-  .preview-layout { @apply grid min-w-0 grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(16rem,.8fr)_minmax(0,1.2fr)] lg:gap-16; }
-  .preview-screen-wrap { @apply flex min-w-0 justify-center; }
-  .preview-phone { @apply w-[min(72vw,19rem)]; }
-  .preview-controls { @apply flex min-w-0 flex-col gap-6; }
-  .preview-tabs { @apply grid grid-cols-1 gap-2 sm:grid-cols-3; }
-  .preview-tab { @apply min-w-0 rounded-full border border-gold-border/25 bg-surface-container px-3 py-3 font-label text-label-sm text-on-surface-muted transition-colors hover:border-gold-border/55 hover:text-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid sm:px-4; }
-  .preview-tab.is-active { @apply border-gold-border/70 bg-surface-container-high text-gold-light; }
-  .preview-caption-card { @apply rounded-lg border border-gold-border/25 bg-surface-container p-5 sm:p-7; }
+  .download-status { @apply max-w-prose rounded-md border border-gold-border/20 bg-surface-container/60 px-4 py-3; }
   .eyebrow { @apply font-label text-label-sm uppercase tracking-[.16em] text-gold-mid; }
   .section-heading { @apply font-headline text-headline-lg-mobile text-on-surface text-balance md:text-headline-lg; }
   .feature-card { @apply flex h-full flex-col items-start gap-4 rounded-lg border border-gold-border/25 bg-surface-container p-6 transition duration-200 hover:-translate-y-1 hover:border-gold-border/50 hover:bg-surface-container-high sm:p-8; }

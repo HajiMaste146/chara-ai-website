@@ -1,5 +1,6 @@
 import '../styles/generated.css';
 import '../styles/fonts.css';
+import { APP_LINKS } from './links.js';
 import { applyLanguage, STORAGE_KEY, translations } from './i18n.js';
 
 const languageButtons = document.querySelectorAll('#lang-id, #lang-en');
@@ -76,36 +77,27 @@ document.querySelectorAll('.faq-item').forEach((item) => {
   });
 });
 
-const previewTabs = [...document.querySelectorAll('[role="tab"][data-preview-target]')];
-const previewImage = document.getElementById('app-preview-image');
-const previewCaption = document.getElementById('app-preview-caption');
-const previewPanel = document.getElementById('app-preview-panel');
+const downloadStatus = document.getElementById('download-status');
+const configuredLinks = { apk: APP_LINKS.apkDriveUrl, play: APP_LINKS.playStoreUrl };
 
-function selectPreview(tab, moveFocus = false) {
-  if (!tab || !previewImage || !previewCaption || !previewPanel) return;
-  previewTabs.forEach((candidate) => {
-    const selected = candidate === tab;
-    candidate.setAttribute('aria-selected', String(selected));
-    candidate.tabIndex = selected ? 0 : -1;
-    candidate.classList.toggle('is-active', selected);
-  });
-  previewImage.src = tab.dataset.previewTarget;
-  previewImage.dataset.i18nAlt = tab.dataset.previewAlt;
-  previewCaption.dataset.i18n = tab.dataset.previewCaption;
-  previewPanel.setAttribute('aria-labelledby', tab.id);
-  applyLanguage(document.documentElement.lang);
-  if (moveFocus) tab.focus();
-}
+document.querySelectorAll('[data-app-link]').forEach((link) => {
+  const url = configuredLinks[link.dataset.appLink]?.trim();
+  if (url) {
+    link.href = url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    return;
+  }
 
-previewTabs.forEach((tab, index) => {
-  tab.addEventListener('click', () => selectPreview(tab));
-  tab.addEventListener('keydown', (event) => {
-    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+  link.addEventListener('click', (event) => {
     event.preventDefault();
-    const nextIndex = event.key === 'Home' ? 0
-      : event.key === 'End' ? previewTabs.length - 1
-        : (index + (event.key === 'ArrowRight' ? 1 : -1) + previewTabs.length) % previewTabs.length;
-    selectPreview(previewTabs[nextIndex], true);
+    if (downloadStatus) downloadStatus.hidden = false;
+    if (mobileMenu?.contains(link)) setMobileMenu(false);
+  });
+  link.addEventListener('keydown', (event) => {
+    if (event.key !== 'Enter' && event.key !== ' ') return;
+    event.preventDefault();
+    link.click();
   });
 });
 

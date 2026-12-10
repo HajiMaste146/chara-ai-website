@@ -14,3 +14,4 @@
 | 03 | [PHASE_03.md](PHASE_03.md) | Done | Pembuatan halaman legal resmi Google Play & AdMob (`privacy`, `terms`, `about`) + `app-ads.txt` (`pub-2838098757607858`). |
 | 04 | [PHASE_04.md](PHASE_04.md) | Done | Optimasi SEO, OpenGraph, ikon/favicon, audit responsivitas (`360px`–`1440px`), dan verifikasi production build siap deploy. |
 | 05 | [PHASE_05.md](PHASE_05.md) | Done | Penggantian logo generik dan ilustrasi buatan dengan aset asli aplikasi (Logo_Aplikasi.png, Layar_Beranda.jpg, Ruang Obrolan.jpg, Layar_Reward.jpg) di seluruh halaman & metadata browser. |
+| 06 | [PHASE_06.md](PHASE_06.md) | Done | Penghapusan section galeri "Lihat aplikasi lebih dekat / Tampilan nyata Chara AI" serta pembaruan dua tombol CTA Hero menjadi Download for Android (APK) (siap tautan Google Drive) dan Unduh di Google Play Store. |

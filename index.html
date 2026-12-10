@@ -78,7 +78,7 @@
               <button type="button" id="lang-id" class="language-button" aria-pressed="true" lang="id">ID</button>
               <button type="button" id="lang-en" class="language-button" aria-pressed="false" lang="en">EN</button>
             </div>
-            <a href="#google-play" class="hidden sm:inline-flex button-primary nav-cta" data-i18n="nav_download">Unduh di Google Play</a>
+            <a href="#download-status" data-app-link="play" class="hidden sm:inline-flex button-primary nav-cta" data-i18n="nav_download">Unduh di Google Play Store</a>
             <button type="button" id="menu-toggle" class="menu-toggle md:hidden" aria-controls="mobile-menu" aria-expanded="false" data-i18n-aria="menu_open">
               <span class="material-symbols-outlined" aria-hidden="true">menu</span>
               <span class="sr-only" data-i18n="menu_open">Buka menu</span>
@@ -90,7 +90,7 @@
           <a href="#coins-pro" class="mobile-nav-link" data-i18n="nav_coins">Koin &amp; Pro</a>
           <a href="#faq" class="mobile-nav-link" data-i18n="nav_faq">FAQ</a>
           <a href="./about.html" class="mobile-nav-link" data-i18n="nav_about">Tentang</a>
-          <a href="#google-play" class="button-primary mt-2" data-i18n="nav_download">Unduh di Google Play</a>
+          <a href="#download-status" data-app-link="play" class="button-primary mt-2" data-i18n="nav_download">Unduh di Google Play Store</a>
         </nav>
       </header>
 
@@ -105,17 +105,17 @@
               </span>
               <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-i18n="hero_title">Hidupkan karakter. Kendalikan ceritamu. Jaga privasimu.</h1>
               <p class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty" data-i18n="hero_subtitle">Chara AI menggabungkan roleplay karakter dan asisten AI dalam satu aplikasi Android. Karakter, persona, dan percakapan tersimpan lokal di perangkat, sementara model AI memakai API key Gemini milikmu sendiri.</p>
-              <div class="flex flex-wrap items-center gap-gutter-md pt-1">
-                <a id="google-play" href="#google-play-note" class="button-primary button-primary-large">
-                  <span class="material-symbols-outlined" aria-hidden="true">shop</span>
-                  <span data-i18n="cta_play">Unduh di Google Play</span>
+              <div class="hero-download-actions flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
+                <a href="#download-status" data-app-link="apk" class="button-primary button-primary-large">
+                  <span class="material-symbols-outlined" aria-hidden="true">download</span>
+                  <span data-i18n="cta_apk">Download for Android (APK)</span>
                 </a>
-                <a href="./about.html" class="button-secondary button-primary-large">
-                  <span data-i18n="cta_architecture">Arsitektur &amp; Privasi</span>
-                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                <a href="#download-status" data-app-link="play" class="button-secondary button-primary-large">
+                  <span class="material-symbols-outlined" aria-hidden="true">shop</span>
+                  <span data-i18n="cta_play">Unduh di Google Play Store</span>
                 </a>
               </div>
-              <p id="google-play-note" class="text-body-sm text-on-surface-muted" data-i18n="play_note">Tautan Google Play akan tersedia saat aplikasi diluncurkan.</p>
+              <p id="download-status" class="download-status text-body-sm text-on-surface-muted" role="status" aria-live="polite" hidden data-i18n="download_links_soon">Tautan unduhan APK Google Drive dan Google Play Store akan segera tersedia.</p>
               <div class="flex flex-wrap gap-2 pt-1" aria-label="Pilar privasi Chara AI" data-i18n-aria="trust_label">
                 <span class="trust-chip"><span class="material-symbols-outlined" aria-hidden="true">database</span><span data-i18n="trust_sqlite">SQLite lokal</span></span>
                 <span class="trust-chip"><span class="material-symbols-outlined" aria-hidden="true">verified_user</span><span data-i18n="trust_keystore">Enkripsi Keystore</span></span>
@@ -165,35 +165,6 @@
                 <h3 class="feature-title" data-i18n="feature_roleplay_title">Roleplay Karakter &amp; Asisten AI</h3>
                 <p class="feature-copy" data-i18n="feature_roleplay_desc">Atur First Message, Memory, dan Aturan Karakter untuk roleplay yang konsisten, atau gunakan mode asisten AI serbaguna. Antarmuka tersedia dalam Bahasa Indonesia dan English.</p>
               </article>
-            </div>
-          </div>
-        </section>
-
-        <section id="app-preview" class="app-preview-section py-16 md:py-section border-t border-gold-border/15 scroll-mt-24">
-          <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-10 md:gap-12">
-            <div class="max-w-3xl flex flex-col gap-gutter-sm">
-              <p class="eyebrow" data-i18n="preview_eyebrow">Lihat aplikasi lebih dekat</p>
-              <h2 class="section-heading" data-i18n="preview_heading">Tampilan nyata Chara AI</h2>
-              <p class="font-body text-body-lg text-on-surface-muted text-pretty" data-i18n="preview_intro">Jelajahi tangkapan layar asli dari beranda privat, ruang obrolan, serta halaman Reward dan Koin.</p>
-            </div>
-            <div class="preview-layout">
-              <div id="app-preview-panel" class="preview-screen-wrap" role="tabpanel" aria-labelledby="preview-tab-reward" tabindex="0">
-                <figure class="phone-frame preview-phone">
-                  <img id="app-preview-image" src="./assets/screen-reward.jpg" alt="Halaman Reward Chara AI dengan saldo dan koin" data-i18n-alt="preview_reward_alt" fetchpriority="high">
-                </figure>
-              </div>
-              <div class="preview-controls">
-                <div class="preview-tabs" role="tablist" aria-label="Pratinjau layar aplikasi" data-i18n-aria="preview_tablist">
-                  <button id="preview-tab-home" class="preview-tab" type="button" role="tab" aria-selected="false" aria-controls="app-preview-panel" tabindex="-1" data-preview-target="./assets/screen-beranda.jpg" data-preview-alt="preview_home_alt" data-preview-caption="preview_home_caption" data-i18n="preview_tab_home">Beranda</button>
-                  <button id="preview-tab-chat" class="preview-tab" type="button" role="tab" aria-selected="false" aria-controls="app-preview-panel" tabindex="-1" data-preview-target="./assets/screen-obrolan.jpg" data-preview-alt="preview_chat_alt" data-preview-caption="preview_chat_caption" data-i18n="preview_tab_chat">Ruang Obrolan</button>
-                  <button id="preview-tab-reward" class="preview-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="app-preview-panel" tabindex="0" data-preview-target="./assets/screen-reward.jpg" data-preview-alt="preview_reward_alt" data-preview-caption="preview_reward_caption" data-i18n="preview_tab_reward">Reward &amp; Koin</button>
-                </div>
-                <div class="preview-caption-card">
-                  <p class="eyebrow" data-i18n="preview_caption_label">Tampilan aplikasi</p>
-                  <h3 id="app-preview-caption" class="font-headline text-title-lg text-gold-light" data-i18n="preview_reward_caption">Reward dan Koin</h3>
-                  <p class="font-body text-body-md leading-relaxed text-on-surface-muted" data-i18n="preview_caption_note">Antarmuka asli Chara AI pada perangkat Android.</p>
-                </div>
-              </div>
             </div>
           </div>
         </section>
