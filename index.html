@@ -95,14 +95,10 @@
       </header>
 
       <main id="top" class="flex-1">
-        <section class="relative pt-8 pb-10 sm:pt-10 sm:pb-16 lg:pt-20 lg:pb-28 overflow-hidden">
+        <section class="relative pt-3 pb-8 sm:pt-10 sm:pb-16 lg:pt-20 lg:pb-28 overflow-hidden">
           <div aria-hidden="true" class="pointer-events-none absolute -top-10 right-0 w-full max-w-2xl h-full bg-gradient-radial from-gold-mid/15 via-gold-deep/5 to-transparent blur-3xl opacity-70"></div>
-          <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-gutter-xl items-center">
+          <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 lg:gap-gutter-xl items-center">
             <div class="order-last lg:order-first lg:col-span-6 flex flex-col items-center text-center lg:items-start lg:text-left gap-4 lg:gap-gutter-lg relative z-10">
-              <span class="inline-flex items-center gap-2 px-2.5 py-1 sm:px-3 sm:py-1.5 lg:px-4 rounded-full bg-surface-container border border-gold-border/35 text-gold-light text-[10.5px] sm:text-xs lg:text-label-md font-label">
-                <span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span>
-                <span data-i18n="hero_badge">Roleplay AI &amp; asisten pintar untuk Android</span>
-              </span>
               <h1 class="font-display text-[1.45rem] leading-[1.2] sm:text-3xl lg:text-[3.25rem] lg:leading-[1.1] text-on-surface text-balance" data-i18n="hero_title">Hidupkan karakter. Kendalikan ceritamu. Jaga privasimu.</h1>
               <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted max-w-prose text-pretty" data-i18n="hero_subtitle">Chara AI menggabungkan roleplay karakter dan asisten AI dalam satu aplikasi Android. Karakter, persona, dan percakapan tersimpan lokal di perangkat, sementara model AI memakai API key Gemini milikmu sendiri.</p>
               <div class="hero-download-actions flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mt-2 lg:mt-0">
@@ -126,10 +122,10 @@
             <div class="order-first lg:order-last lg:col-span-6 relative flex items-center justify-center py-3 sm:py-5 lg:py-8 px-2 sm:px-6">
               <div aria-hidden="true" class="phone-glow absolute inset-0"></div>
               <div class="hero-phones relative z-10 flex items-center justify-center w-full max-w-lg">
-                <figure class="phone-frame phone-frame-back">
+                <figure class="phone-frame phone-frame-front">
                   <img src="./assets/screen-beranda.jpg" alt="Beranda Chara AI dengan daftar karakter" data-i18n-alt="hero_phone_home_alt" loading="lazy">
                 </figure>
-                <figure class="phone-frame phone-frame-front">
+                <figure class="phone-frame phone-frame-back">
                   <img src="./assets/screen-obrolan.jpg" alt="Ruang obrolan Chara AI dengan konteks persona terisolasi" data-i18n-alt="hero_phone_chat_alt" fetchpriority="high">
                 </figure>
               </div>
@@ -144,7 +140,7 @@
               <h2 class="section-heading" data-i18n="features_heading">Cerita dan kendali tetap di tanganmu</h2>
               <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted text-pretty" data-i18n="features_intro">Dari penyimpanan lokal sampai memori per persona, setiap bagian Chara AI dibuat agar pengalaman AI terasa personal tanpa melepas kendali atas datamu.</p>
             </div>
-            <div class="mobile-card-carousel md:grid md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <div id="feature-carousel" class="mobile-card-carousel md:grid md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch" data-carousel>
               <article class="feature-card">
                 <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">database</span></div>
                 <h3 class="feature-title" data-i18n="feature_local_title">Arsitektur Local-First &amp; Backup JSON</h3>
@@ -166,6 +162,12 @@
                 <p class="feature-copy" data-i18n="feature_roleplay_desc">Atur First Message, Memory, dan Aturan Karakter untuk roleplay yang konsisten, atau gunakan mode asisten AI serbaguna. Antarmuka tersedia dalam Bahasa Indonesia dan English.</p>
               </article>
             </div>
+            <div class="carousel-dots md:hidden" data-carousel-dots="feature-carousel" role="group" aria-label="Posisi kartu fitur" data-i18n-aria="carousel_features_label">
+              <button type="button" class="carousel-dot is-active" data-slide="0" aria-label="Kartu 1 dari 4" aria-current="true"></button>
+              <button type="button" class="carousel-dot" data-slide="1" aria-label="Kartu 2 dari 4"></button>
+              <button type="button" class="carousel-dot" data-slide="2" aria-label="Kartu 3 dari 4"></button>
+              <button type="button" class="carousel-dot" data-slide="3" aria-label="Kartu 4 dari 4"></button>
+            </div>
           </div>
         </section>
 
@@ -177,7 +179,7 @@
               <h2 class="section-heading" data-i18n="coins_heading">Mulai gratis. Pilih cara lanjutmu.</h2>
               <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted" data-i18n="coins_intro">Koin dan Pro mengatur kuota akses fitur di aplikasi Chara AI. Keduanya terpisah dari kuota maupun biaya API key BYOK yang ditentukan penyedia model.</p>
             </div>
-            <div class="mobile-card-carousel md:grid md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <div id="coins-carousel" class="mobile-card-carousel md:grid md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch" data-carousel>
               <article class="economy-card">
                 <div class="economy-icon"><span class="material-symbols-outlined" aria-hidden="true">redeem</span></div>
                 <p class="economy-label" data-i18n="coins_starter_label">Saldo awal</p>
@@ -194,10 +196,15 @@
                 <div class="economy-icon"><span class="material-symbols-outlined" aria-hidden="true">workspace_premium</span></div>
                 <p class="economy-label" data-i18n="coins_pro_label">Akses premium</p>
                 <h3 class="economy-title" data-i18n="coins_pro_title">Pro Membership</h3>
-                <p class="economy-price" data-i18n="coins_pro_price">Rp15.000 / 2 Minggu</p>
+                <p class="economy-price text-2xl sm:text-3xl" data-i18n="coins_pro_price">Rp15.000 / 2 Minggu</p>
                 <p class="economy-unlimited"><span aria-hidden="true">∞</span> <span data-i18n="coins_pro_unlimited">Pesan AI tanpa batas selama 14 hari</span></p>
                 <p class="economy-copy" data-i18n="coins_pro_desc">Pembelian diproses melalui Google Play Billing. Periksa detail penawaran di aplikasi sebelum membeli.</p>
               </article>
+            </div>
+            <div class="carousel-dots md:hidden" data-carousel-dots="coins-carousel" role="group" aria-label="Posisi kartu koin" data-i18n-aria="carousel_coins_label">
+              <button type="button" class="carousel-dot is-active" data-slide="0" aria-label="Kartu 1 dari 3" aria-current="true"></button>
+              <button type="button" class="carousel-dot" data-slide="1" aria-label="Kartu 2 dari 3"></button>
+              <button type="button" class="carousel-dot" data-slide="2" aria-label="Kartu 3 dari 3"></button>
             </div>
             <p class="economy-note"><span class="material-symbols-outlined" aria-hidden="true">info</span><span data-i18n="coins_note">Koin dan Pro hanya mengatur akses fitur di Chara AI, bukan kuota API Gemini. Penggunaan API key pribadi dapat tunduk pada batas dan biaya dari penyedia model.</span></p>
           </div>
@@ -210,7 +217,7 @@
               <h2 class="section-heading" data-i18n="faq_heading">Pertanyaan yang sering diajukan</h2>
               <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-md text-on-surface-muted max-w-xl" data-i18n="faq_intro">Kenali cara kerja penyimpanan lokal, privasi, BYOK, dan pilihan akses di Chara AI.</p>
             </div>
-            <div class="flex flex-col gap-gutter-md" data-faq-list>
+            <div class="flex flex-col gap-2 sm:gap-3" data-faq-list>
               <details class="faq-item" open>
                 <summary class="faq-summary" aria-expanded="true"><span data-i18n="faq_q1">Apa itu Chara AI?</span><span class="material-symbols-outlined faq-chevron" aria-hidden="true">expand_more</span></summary>
                 <div class="faq-answer"><p data-i18n="faq_a1">Chara AI adalah aplikasi Android untuk roleplay karakter dan asisten chat AI. Kamu dapat membuat karakter dan persona, mengatur konteks cerita, serta memakai model AI dengan API key milikmu sendiri.</p></div>
@@ -238,12 +245,24 @@
             </div>
           </div>
         </section>
+        <section class="border-t border-gold-border/15 py-8 sm:py-12">
+          <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin">
+            <div class="closing-cta flex flex-col items-center gap-3 rounded-2xl border border-gold-border/30 bg-surface-container p-5 text-center sm:gap-4 sm:p-8">
+              <h2 class="font-headline text-[1.2rem] font-semibold leading-snug text-on-surface sm:text-2xl" data-i18n="closing_cta_title">Siap memulai ceritamu?</h2>
+              <p class="max-w-xl font-body text-[12.5px] leading-relaxed text-on-surface-muted sm:text-sm" data-i18n="closing_cta_desc">Unduh Chara AI dan nikmati roleplay karakter dengan kontrol privasi di tanganmu.</p>
+              <a href="#download-status" data-app-link="apk" class="button-primary button-primary-large closing-cta-button">
+                <span class="material-symbols-outlined" aria-hidden="true">download</span>
+                <span data-i18n="closing_cta_button">Download for Android (APK)</span>
+              </a>
+            </div>
+          </div>
+        </section>
       </main>
 
       <footer class="border-t border-gold-border/20 bg-surface-container/50">
-        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-12 flex flex-col gap-10">
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div class="flex flex-col gap-3 sm:col-span-2">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-8 sm:py-12 flex flex-col gap-6 sm:gap-10">
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-8">
+            <div class="col-span-2 sm:col-span-1 flex flex-col gap-3">
               <a href="#top" class="flex items-center gap-3 w-fit" data-i18n-aria="brand_home">
                 <img src="./assets/logo-chara-ai.png" alt="Logo Chara AI" data-i18n-alt="footer_logo_alt" class="brand-logo w-9 h-9 rounded-xl object-cover border border-gold-border/40">
                 <span class="font-headline text-title-lg text-on-surface">Chara AI</span>

@@ -7,6 +7,16 @@ const languageButtons = document.querySelectorAll('#lang-id, #lang-en');
 const menuButton = document.getElementById('menu-toggle');
 const mobileMenu = document.getElementById('mobile-menu');
 
+function updateCarouselIndicatorLabels(language) {
+  const label = translations[language].carousel_slide_label;
+  document.querySelectorAll('[data-carousel-dots]').forEach((group) => {
+    const buttons = [...group.querySelectorAll('.carousel-dot')];
+    buttons.forEach((button, index) => {
+      button.setAttribute('aria-label', label.replace('{current}', String(index + 1)).replace('{total}', String(buttons.length)));
+    });
+  });
+}
+
 function readSavedLanguage() {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
@@ -18,6 +28,7 @@ function readSavedLanguage() {
 
 function changeLanguage(language) {
   const lang = applyLanguage(language);
+  updateCarouselIndicatorLabels(lang);
   try {
     localStorage.setItem(STORAGE_KEY, lang);
   } catch {
@@ -75,6 +86,46 @@ document.querySelectorAll('.faq-item').forEach((item) => {
       });
     }
   });
+});
+
+document.querySelectorAll('[data-carousel]').forEach((carousel) => {
+  const group = document.querySelector(`[data-carousel-dots="${carousel.id}"]`);
+  if (!group) return;
+
+  const cards = [...carousel.children];
+  const dots = [...group.querySelectorAll('.carousel-dot')];
+  let scrollFrame = 0;
+
+  function updateActiveDot() {
+    const gap = Number.parseFloat(getComputedStyle(carousel).columnGap) || 0;
+    const cardWidth = cards[0]?.getBoundingClientRect().width || 1;
+    const activeIndex = Math.min(dots.length - 1, Math.round(carousel.scrollLeft / (cardWidth + gap)));
+    dots.forEach((dot, index) => {
+      const active = index === activeIndex;
+      dot.classList.toggle('is-active', active);
+      if (active) dot.setAttribute('aria-current', 'true');
+      else dot.removeAttribute('aria-current');
+    });
+  }
+
+  carousel.addEventListener('scroll', () => {
+    if (scrollFrame) return;
+    scrollFrame = requestAnimationFrame(() => {
+      scrollFrame = 0;
+      updateActiveDot();
+    });
+  }, { passive: true });
+
+  group.addEventListener('click', (event) => {
+    const dot = event.target.closest('.carousel-dot');
+    if (!dot) return;
+    const target = cards[Number(dot.dataset.slide)];
+    if (!target) return;
+    const distance = target.getBoundingClientRect().left - cards[0].getBoundingClientRect().left;
+    carousel.scrollTo({ left: carousel.scrollLeft + distance, behavior: 'smooth' });
+  });
+
+  updateActiveDot();
 });
 
 const downloadStatus = document.getElementById('download-status');
