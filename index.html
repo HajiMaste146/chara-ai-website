@@ -18,7 +18,8 @@
     <meta name="twitter:title" content="Chara AI — Roleplay Karakter AI Privat untuk Android">
     <meta name="twitter:description" content="Roleplay karakter dan asisten AI Android. Cerita tersimpan lokal, memori karakter terisolasi, dan gunakan API key milikmu sendiri.">
     <meta name="twitter:image" content="./assets/og-card.png">
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="icon" type="image/png" href="./assets/logo-chara-ai.png">
+    <link rel="apple-touch-icon" href="./assets/logo-chara-ai.png">
     <link rel="manifest" href="./site.webmanifest">
     <script type="module" src="./src/scripts/main.js"></script>
     <title>Chara AI — Roleplay Karakter AI Privat untuk Android</title>
@@ -61,7 +62,7 @@
       <header class="sticky top-0 z-50 w-full bg-surface/90 backdrop-blur-xl border-b border-gold-border/20">
         <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 md:h-20 flex items-center justify-between gap-3">
           <a href="#top" class="flex items-center gap-2.5 shrink-0 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid" data-i18n-aria="brand_home">
-            <img src="./assets/brand-mark.jpg" alt="Logo Chara AI" data-i18n-alt="brand_logo_alt" class="w-9 h-9 sm:w-10 sm:h-10 rounded-md object-cover border border-gold-border/30">
+            <img src="./assets/logo-chara-ai.png" alt="Logo Chara AI" data-i18n-alt="brand_logo_alt" class="brand-logo w-9 h-9 sm:w-10 sm:h-10 rounded-xl object-cover border border-gold-border/40">
             <span class="font-headline text-title-lg text-on-surface tracking-tight">Chara AI</span>
           </a>
 
@@ -122,15 +123,15 @@
               </div>
             </div>
 
-            <div class="lg:col-span-6 relative flex items-center justify-center min-h-[24rem] sm:min-h-[31rem] py-8">
-              <div aria-hidden="true" class="absolute inset-0 flex items-center justify-center"><div class="w-72 h-72 md:w-96 md:h-96 rounded-full bg-gold-mid/20 blur-3xl"></div></div>
-              <div class="relative flex items-center justify-center w-full max-w-lg">
-                <div class="relative z-10 w-44 sm:w-56 md:w-64 translate-x-12 sm:translate-x-16 translate-y-6 rotate-6 rounded-xl p-1.5 bg-surface-container border border-gold-border/40 shadow-2xl">
-                  <div class="rounded-lg overflow-hidden bg-surface border border-gold-border/20"><img src="./assets/product-screen-1.jpg" alt="Layar Koin dan Pro Chara AI di Android" data-i18n-alt="hero_phone_rewards_alt" class="w-full h-auto block object-cover" loading="lazy"></div>
-                </div>
-                <div class="relative z-20 w-48 sm:w-60 md:w-72 -translate-x-10 sm:-translate-x-14 -translate-y-2 -rotate-2 rounded-xl p-1.5 bg-surface-container border border-gold-border/50 shadow-2xl">
-                  <div class="rounded-lg overflow-hidden bg-surface border border-gold-border/25"><img src="./assets/product-screen-2.jpg" alt="Beranda Chara AI dengan karakter AI dan kolom pencarian" data-i18n-alt="hero_phone_home_alt" class="w-full h-auto block object-cover" fetchpriority="high"></div>
-                </div>
+            <div class="lg:col-span-6 relative flex items-center justify-center py-8 px-2 sm:px-6">
+              <div aria-hidden="true" class="phone-glow absolute inset-0"></div>
+              <div class="hero-phones relative z-10 flex items-center justify-center w-full max-w-lg">
+                <figure class="phone-frame phone-frame-secondary">
+                  <img src="./assets/screen-beranda.jpg" alt="Beranda Chara AI dengan daftar karakter" data-i18n-alt="hero_phone_home_alt" loading="lazy">
+                </figure>
+                <figure class="phone-frame phone-frame-primary">
+                  <img src="./assets/screen-obrolan.jpg" alt="Ruang obrolan Chara AI dengan konteks persona terisolasi" data-i18n-alt="hero_phone_chat_alt" fetchpriority="high">
+                </figure>
               </div>
             </div>
           </div>
@@ -164,6 +165,35 @@
                 <h3 class="feature-title" data-i18n="feature_roleplay_title">Roleplay Karakter &amp; Asisten AI</h3>
                 <p class="feature-copy" data-i18n="feature_roleplay_desc">Atur First Message, Memory, dan Aturan Karakter untuk roleplay yang konsisten, atau gunakan mode asisten AI serbaguna. Antarmuka tersedia dalam Bahasa Indonesia dan English.</p>
               </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="app-preview" class="app-preview-section py-16 md:py-section border-t border-gold-border/15 scroll-mt-24">
+          <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-10 md:gap-12">
+            <div class="max-w-3xl flex flex-col gap-gutter-sm">
+              <p class="eyebrow" data-i18n="preview_eyebrow">Lihat aplikasi lebih dekat</p>
+              <h2 class="section-heading" data-i18n="preview_heading">Tampilan nyata Chara AI</h2>
+              <p class="font-body text-body-lg text-on-surface-muted text-pretty" data-i18n="preview_intro">Jelajahi tangkapan layar asli dari beranda privat, ruang obrolan, serta halaman Reward dan Koin.</p>
+            </div>
+            <div class="preview-layout">
+              <div id="app-preview-panel" class="preview-screen-wrap" role="tabpanel" aria-labelledby="preview-tab-reward" tabindex="0">
+                <figure class="phone-frame preview-phone">
+                  <img id="app-preview-image" src="./assets/screen-reward.jpg" alt="Halaman Reward Chara AI dengan saldo dan koin" data-i18n-alt="preview_reward_alt" fetchpriority="high">
+                </figure>
+              </div>
+              <div class="preview-controls">
+                <div class="preview-tabs" role="tablist" aria-label="Pratinjau layar aplikasi" data-i18n-aria="preview_tablist">
+                  <button id="preview-tab-home" class="preview-tab" type="button" role="tab" aria-selected="false" aria-controls="app-preview-panel" tabindex="-1" data-preview-target="./assets/screen-beranda.jpg" data-preview-alt="preview_home_alt" data-preview-caption="preview_home_caption" data-i18n="preview_tab_home">Beranda</button>
+                  <button id="preview-tab-chat" class="preview-tab" type="button" role="tab" aria-selected="false" aria-controls="app-preview-panel" tabindex="-1" data-preview-target="./assets/screen-obrolan.jpg" data-preview-alt="preview_chat_alt" data-preview-caption="preview_chat_caption" data-i18n="preview_tab_chat">Ruang Obrolan</button>
+                  <button id="preview-tab-reward" class="preview-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="app-preview-panel" tabindex="0" data-preview-target="./assets/screen-reward.jpg" data-preview-alt="preview_reward_alt" data-preview-caption="preview_reward_caption" data-i18n="preview_tab_reward">Reward &amp; Koin</button>
+                </div>
+                <div class="preview-caption-card">
+                  <p class="eyebrow" data-i18n="preview_caption_label">Tampilan aplikasi</p>
+                  <h3 id="app-preview-caption" class="font-headline text-title-lg text-gold-light" data-i18n="preview_reward_caption">Reward dan Koin</h3>
+                  <p class="font-body text-body-md leading-relaxed text-on-surface-muted" data-i18n="preview_caption_note">Antarmuka asli Chara AI pada perangkat Android.</p>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -244,7 +274,7 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             <div class="flex flex-col gap-3 sm:col-span-2">
               <a href="#top" class="flex items-center gap-3 w-fit" data-i18n-aria="brand_home">
-                <img src="./assets/brand-mark.jpg" alt="Logo Chara AI" data-i18n-alt="footer_logo_alt" class="w-9 h-9 rounded-md object-cover border border-gold-border/30">
+                <img src="./assets/logo-chara-ai.png" alt="Logo Chara AI" data-i18n-alt="footer_logo_alt" class="brand-logo w-9 h-9 rounded-xl object-cover border border-gold-border/40">
                 <span class="font-headline text-title-lg text-on-surface">Chara AI</span>
               </a>
               <p class="font-body text-body-md text-on-surface-muted max-w-md" data-i18n="footer_brand">Character + Roleplay + AI. Ruang privat untuk cerita karakter dan bantuan AI di Android.</p>

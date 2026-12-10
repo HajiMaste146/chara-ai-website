@@ -24,6 +24,23 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .mobile-nav-link { @apply rounded-md px-3 py-3 font-label text-label-md text-on-surface-muted transition-colors hover:bg-surface-container-high hover:text-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid; }
   .trust-chip { @apply inline-flex items-center gap-1.5 rounded-full border border-gold-border/20 bg-surface-container/75 px-3 py-1.5 font-label text-label-sm text-on-surface-muted; }
   .trust-chip .material-symbols-outlined { @apply text-gold-mid; }
+  .brand-logo { @apply shrink-0 bg-surface-container object-cover; }
+  .legal-wordmark { @apply inline-flex items-center gap-2; }
+  .legal-footer-brand { @apply mb-5 inline-flex w-fit items-center gap-3 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid; }
+  .phone-glow { background: radial-gradient(ellipse at 55% 48%, rgb(212 175 55 / .19), transparent 66%); filter: blur(30px); }
+  .hero-phones { gap: clamp(.25rem, 2vw, 1rem); }
+  .phone-frame { @apply overflow-hidden rounded-[1.4rem] border border-gold-border/45 bg-surface-container p-1.5 shadow-2xl; aspect-ratio: 720 / 1640; box-shadow: inset 0 0 18px rgb(245 210 122 / .1), 0 24px 64px rgb(0 0 0 / .52); }
+  .phone-frame img { @apply block h-full w-full rounded-[1rem] object-cover; aspect-ratio: 720 / 1640; }
+  .phone-frame-secondary { @apply w-[43%] -rotate-3 opacity-85; }
+  .phone-frame-primary { @apply w-[49%] rotate-2; }
+  .preview-layout { @apply grid min-w-0 grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(16rem,.8fr)_minmax(0,1.2fr)] lg:gap-16; }
+  .preview-screen-wrap { @apply flex min-w-0 justify-center; }
+  .preview-phone { @apply w-[min(72vw,19rem)]; }
+  .preview-controls { @apply flex min-w-0 flex-col gap-6; }
+  .preview-tabs { @apply grid grid-cols-1 gap-2 sm:grid-cols-3; }
+  .preview-tab { @apply min-w-0 rounded-full border border-gold-border/25 bg-surface-container px-3 py-3 font-label text-label-sm text-on-surface-muted transition-colors hover:border-gold-border/55 hover:text-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid sm:px-4; }
+  .preview-tab.is-active { @apply border-gold-border/70 bg-surface-container-high text-gold-light; }
+  .preview-caption-card { @apply rounded-lg border border-gold-border/25 bg-surface-container p-5 sm:p-7; }
   .eyebrow { @apply font-label text-label-sm uppercase tracking-[.16em] text-gold-mid; }
   .section-heading { @apply font-headline text-headline-lg-mobile text-on-surface text-balance md:text-headline-lg; }
   .feature-card { @apply flex h-full flex-col items-start gap-4 rounded-lg border border-gold-border/25 bg-surface-container p-6 transition duration-200 hover:-translate-y-1 hover:border-gold-border/50 hover:bg-surface-container-high sm:p-8; }

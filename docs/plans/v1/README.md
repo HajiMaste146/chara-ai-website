@@ -13,3 +13,4 @@
 | 02 | [PHASE_02.md](PHASE_02.md) | Done | Implementasi penuh Landing Page **Chara AI** berbasis desain Stitch + dukungan dwibahasa (`Indonesia` & `English`). |
 | 03 | [PHASE_03.md](PHASE_03.md) | Done | Pembuatan halaman legal resmi Google Play & AdMob (`privacy`, `terms`, `about`) + `app-ads.txt` (`pub-2838098757607858`). |
 | 04 | [PHASE_04.md](PHASE_04.md) | Done | Optimasi SEO, OpenGraph, ikon/favicon, audit responsivitas (`360px`–`1440px`), dan verifikasi production build siap deploy. |
+| 05 | [PHASE_05.md](PHASE_05.md) | Done | Penggantian logo generik dan ilustrasi buatan dengan aset asli aplikasi (Logo_Aplikasi.png, Layar_Beranda.jpg, Ruang Obrolan.jpg, Layar_Reward.jpg) di seluruh halaman & metadata browser. |

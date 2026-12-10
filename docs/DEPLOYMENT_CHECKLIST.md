@@ -6,8 +6,8 @@
 - Publish the **contents** of `dist/` to the root of a static HTTPS website. Keep file names and relative paths intact.
 - Confirm these files are reachable from the published site root:
   - `index.html`, `about.html`, `privacy.html`, `terms.html`
-  - `app-ads.txt`, `robots.txt`, `favicon.svg`, `site.webmanifest`
-  - `assets/` (including `og-card.png`, the Chara AI screen images, and any referenced assets)
+  - `app-ads.txt`, `robots.txt`, `site.webmanifest`
+  - `assets/` (including `logo-chara-ai.png`, `screen-beranda.jpg`, `screen-obrolan.jpg`, `screen-reward.jpg`, `og-card.png`, and any referenced assets)
 - Check the four pages and the files above over HTTPS. Confirm the browser console and network panel show no missing local assets.
 - Confirm `robots.txt` allows crawling and does not block `/app-ads.txt`.
 

@@ -9,7 +9,7 @@ Sumber: `Design/stitch_chara_ai_landing_page/` (folder hasil ekstrak; arsip asli
 | `chara_ai_official_landing_page/code.html` | Landing page satu layar panjang, dengan navigasi, hero, showcase mockup, fitur, koin/Pro, FAQ, footer, serta switch bahasa ID/EN. |
 | `chara_ai_legal_documentation/code.html` | Dokumen kebijakan privasi, ketentuan layanan, dan arsitektur lokal dalam panel/tab. |
 
-Ekspor terdiri dari dua file HTML mandiri tanpa stylesheet, script, font, atau gambar lokal. Styling awal memakai Tailwind CDN dan konfigurasi inline. Gambar awal merujuk ke Google-hosted `lh3.googleusercontent.com/aida/...`; respons gambar yang tersedia pada workspace bukan berkas gambar valid, sehingga ilustrasi produk dan mark lokal dibuat sebagai SVG di `src/assets/illustrations/` lalu dirender menjadi JPEG yang valid di `public/assets/`. Font Inter, Plus Jakarta Sans, dan Material Symbols disimpan lokal di `src/assets/`.
+Ekspor terdiri dari dua file HTML mandiri tanpa stylesheet, script, font, atau gambar lokal. Styling awal memakai Tailwind CDN dan konfigurasi inline. Website kini memakai empat aset aplikasi asli dari `Design/images/` yang disalin ke `public/assets/`: `logo-chara-ai.png`, `screen-beranda.jpg`, `screen-obrolan.jpg`, dan `screen-reward.jpg`. Ketiga screenshot asli berukuran 720×1640 (rasio 720:1640); ilustrasi mockup buatan pada landing page telah diganti. File sumber desain dan screenshot tetap utuh. Font Inter, Plus Jakarta Sans, dan Material Symbols disimpan lokal di `src/assets/`.
 
 ## Section landing page
 
@@ -30,7 +30,8 @@ Ekspor terdiri dari dua file HTML mandiri tanpa stylesheet, script, font, atau g
 
 ## Aset visual
 
-- Mark/logo lokal dan empat ilustrasi layar produk lokal tersedia sebagai SVG sumber di `src/assets/illustrations/` dan JPEG di `public/assets/`.
+- Logo resmi aplikasi dan tiga screenshot asli dari perangkat tersedia di `public/assets/` dengan nama file lowercase dan hyphen.
+- `public/assets/og-card.png` berukuran 1200×630 dan menampilkan logo resmi pada latar Black & Gold.
 - File font lokal Inter, Plus Jakarta Sans, dan Material Symbols Outlined berada di `src/assets/`, dengan definisi `@font-face` di `src/styles/fonts.css`.
 - Ikon antarmuka berupa ligature Material Symbols, bukan file ikon lokal.
 - Legal export tidak memiliki aset gambar tambahan.

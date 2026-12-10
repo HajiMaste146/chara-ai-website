@@ -76,6 +76,39 @@ document.querySelectorAll('.faq-item').forEach((item) => {
   });
 });
 
+const previewTabs = [...document.querySelectorAll('[role="tab"][data-preview-target]')];
+const previewImage = document.getElementById('app-preview-image');
+const previewCaption = document.getElementById('app-preview-caption');
+const previewPanel = document.getElementById('app-preview-panel');
+
+function selectPreview(tab, moveFocus = false) {
+  if (!tab || !previewImage || !previewCaption || !previewPanel) return;
+  previewTabs.forEach((candidate) => {
+    const selected = candidate === tab;
+    candidate.setAttribute('aria-selected', String(selected));
+    candidate.tabIndex = selected ? 0 : -1;
+    candidate.classList.toggle('is-active', selected);
+  });
+  previewImage.src = tab.dataset.previewTarget;
+  previewImage.dataset.i18nAlt = tab.dataset.previewAlt;
+  previewCaption.dataset.i18n = tab.dataset.previewCaption;
+  previewPanel.setAttribute('aria-labelledby', tab.id);
+  applyLanguage(document.documentElement.lang);
+  if (moveFocus) tab.focus();
+}
+
+previewTabs.forEach((tab, index) => {
+  tab.addEventListener('click', () => selectPreview(tab));
+  tab.addEventListener('keydown', (event) => {
+    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+    event.preventDefault();
+    const nextIndex = event.key === 'Home' ? 0
+      : event.key === 'End' ? previewTabs.length - 1
+        : (index + (event.key === 'ArrowRight' ? 1 : -1) + previewTabs.length) % previewTabs.length;
+    selectPreview(previewTabs[nextIndex], true);
+  });
+});
+
 const sectionLinks = document.querySelectorAll('.nav-link[href^="#"]');
 if ('IntersectionObserver' in window && sectionLinks.length) {
   const sectionObserver = new IntersectionObserver((entries) => {
