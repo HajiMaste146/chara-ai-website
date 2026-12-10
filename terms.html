@@ -1,8 +1,101 @@
-﻿<!doctype html>
-<html lang="id" class="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0B0B0D"><title>Ketentuan Layanan Ã¢â‚¬â€- Chara AI</title>
-<script type="module" src="./src/scripts/main.js"></script></head>
-<body class="min-h-screen bg-surface text-on-surface font-body antialiased"><header class="border-b border-gold-border/20"><nav class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between"><a href="./index.html" class="font-headline text-title-lg text-gold-light">Chara AI</a><a href="./index.html" class="text-on-surface-muted hover:text-gold-light">Kembali ke beranda</a></nav></header>
-<main class="max-w-3xl mx-auto px-gutter-lg py-20"><span class="text-label-md text-gold-mid">CHARA AI Ã‚Â· INFORMASI</span><h1 class="mt-4 font-headline text-headline-lg-mobile md:text-headline-lg">Ketentuan Layanan</h1><p class="mt-6 text-body-lg text-on-surface-muted">Ketentuan penggunaan Chara AI untuk pembuatan karakter, roleplay, BYOK, dan fitur aplikasi akan dijelaskan di sini.</p><p class="mt-10 text-body-sm text-on-surface-muted">Informasi lengkap akan tersedia pada tahap berikutnya.</p></main>
-<footer class="border-t border-gold-border/20 bg-surface-container/50"><div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-8 text-body-sm text-on-surface-muted">Ã‚Â© 2026 Chara AI Ã‚Â· <a href="./privacy.html">Privasi</a> Ã‚Â· <a href="./terms.html">Ketentuan</a> Ã‚Â· <a href="./about.html">Tentang</a></div></footer></body></html>
+<!doctype html>
+<html lang="id" class="dark">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B0B0D">
+    <script type="module" src="./src/scripts/main.js"></script>
+    <title>Ketentuan Layanan Chara AI</title>
+  </head>
+  <body data-page="terms" class="min-h-screen bg-surface text-on-surface font-body antialiased">
+    <header id="top" class="legal-header">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="legal-header-top">
+          <a href="./index.html" class="legal-brand"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span><span data-i18n="legal_home">Kembali ke beranda</span></a>
+          <div class="flex items-center gap-3">
+            <span class="font-headline text-title-md text-gold-light">Chara AI</span>
+            <div class="language-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="language_group">
+              <button type="button" id="lang-id" class="language-button" aria-pressed="true" lang="id">ID</button>
+              <button type="button" id="lang-en" class="language-button" aria-pressed="false" lang="en">EN</button>
+            </div>
+          </div>
+        </div>
+        <nav class="legal-nav" aria-label="Navigasi dokumen" data-i18n-aria="legal_nav">
+          <a href="./about.html" class="legal-tab" data-i18n="legal_about">Tentang &amp; Arsitektur Lokal</a>
+          <a href="./privacy.html" class="legal-tab" data-i18n="legal_privacy">Kebijakan Privasi</a>
+          <a href="./terms.html" class="legal-tab is-active" aria-current="page" data-i18n="legal_terms">Ketentuan Layanan</a>
+        </nav>
+      </div>
+    </header>
 
+    <main class="max-w-7xl mx-auto w-full px-gutter-md md:px-page-margin py-10 md:py-16">
+      <div class="legal-layout">
+        <aside class="legal-toc" aria-labelledby="toc-heading">
+          <h2 id="toc-heading" class="legal-toc-heading" data-i18n="legal_toc">Daftar isi</h2>
+          <nav aria-label="Daftar isi" data-i18n-aria="legal_toc">
+            <a href="#overview" data-i18n="terms_heading">Ketentuan Layanan</a>
+            <a href="#acceptance" data-i18n="terms_s1_title">1. Penerimaan &amp; Kelayakan Pengguna</a>
+            <a href="#byok" data-i18n="terms_s2_title">2. BYOK</a>
+            <a href="#user-content" data-i18n="terms_s3_title">3. Konten Pengguna</a>
+            <a href="#coins-pro" data-i18n="terms_s4_title">4. Sistem Koin &amp; Pro Membership</a>
+            <a href="#disclaimer" data-i18n="terms_s5_title">5. Batasan Tanggung Jawab</a>
+            <a href="#changes" data-i18n="terms_s6_title">6. Perubahan &amp; Kontak</a>
+          </nav>
+        </aside>
+
+        <article class="legal-document-card">
+          <header class="legal-document-heading" id="overview">
+            <span class="legal-date" data-i18n="legal_effective">Berlaku sejak 10 Desember 2026</span>
+            <h1 data-i18n="terms_heading">Ketentuan Layanan</h1>
+            <p data-i18n="terms_intro">Ketentuan ini berlaku untuk penggunaan aplikasi Chara AI, termasuk fitur roleplay karakter, asisten AI, Koin, dan Pro Membership. Ketentuan penyedia AI dan Google Play berlaku secara terpisah untuk layanan mereka.</p>
+          </header>
+
+          <section class="legal-section" id="acceptance">
+            <h2 data-i18n="terms_s1_title">1. Penerimaan Ketentuan &amp; Kelayakan Pengguna</h2>
+            <p data-i18n="terms_s1_body">Dengan memasang atau menggunakan Chara AI, pengguna menyetujui ketentuan ini dan wajib mematuhi hukum yang berlaku serta persyaratan usia Google Play di wilayahnya. Penggunaan Gemini API memiliki persyaratan tersendiri: ketentuan Google saat ini mensyaratkan pengguna API berusia setidaknya 18 tahun, membatasi wilayah yang tersedia, dan menyatakan API ditujukan untuk penggunaan profesional atau bisnis, bukan penggunaan konsumen. Ketentuan ini dapat membatasi pemakaian API melalui aplikasi konsumen seperti Chara AI. Gunakan penyedia hanya jika penggunaan tersebut diizinkan oleh ketentuannya.</p>
+          </section>
+          <section class="legal-section" id="byok">
+            <h2 data-i18n="terms_s2_title">2. BYOK (Bring Your Own Key)</h2>
+            <p data-i18n="terms_s2_body">Pengguna menyediakan dan mengelola API key Google Gemini sendiri, menjaga kerahasiaannya, serta bertanggung jawab atas kuota, batas laju, dan biaya yang dikenakan penyedia API. API key disimpan terenkripsi di perangkat melalui Android Keystore dan permintaan dikirim langsung ke penyedia yang dipilih. Jangan membagikan key atau memakai key yang tidak berhak digunakan. Ketentuan dan kebijakan penyedia API mengatur akses serta pemrosesan konten.</p>
+          </section>
+          <section class="legal-section" id="user-content">
+            <h2 data-i18n="terms_s3_title">3. Konten Pengguna &amp; Tanggung Jawab Roleplay</h2>
+            <p data-i18n="terms_s3_body">Pengguna bertanggung jawab atas instruksi, karakter, dan percakapan yang dibuat atau dikirim, serta wajib mematuhi hukum dan kebijakan penggunaan penyedia model AI. Jangan mengirim konten yang tidak berhak digunakan atau data pribadi/rahasia ke layanan yang ketentuan datanya tidak sesuai. Respons AI dibuat otomatis, dapat keliru, tidak lengkap, atau tidak sesuai konteks; periksa hasil sebelum mengandalkannya. Respons bukan nasihat medis, hukum, keuangan, atau profesional.</p>
+          </section>
+          <section class="legal-section" id="coins-pro">
+            <h2 data-i18n="terms_s4_title">4. Sistem Koin &amp; Pro Membership</h2>
+            <p data-i18n="terms_s4_intro">Fitur Koin dan Pro mengatur akses di dalam Chara AI dan terpisah dari kuota atau biaya API key pengguna:</p>
+            <ul class="legal-list">
+              <li data-i18n="terms_s4_item1">Pengguna baru menerima saldo awal 15 Koin. Satu pesan AI menggunakan 1 Koin; Koin hanya dipotong setelah balasan AI berhasil diterima.</li>
+              <li data-i18n="terms_s4_item2">Pengguna dapat memperoleh +10 Koin melalui satu tayangan video iklan Rewarded opsional dari Google AdMob setelah tayangan selesai.</li>
+              <li data-i18n="terms_s4_item3">Pro Membership seharga Rp15.000 / 2 Minggu memberikan pesan AI tanpa batas pemotongan Koin aplikasi selama 14 hari. Pembelian diproses melalui Google Play Billing; harga dan ketentuan yang tampil saat pembelian berlaku.</li>
+              <li data-i18n="terms_s4_item4">Saldo Koin dan status Pro disimpan terenkripsi secara lokal dan tidak disertakan dalam backup JSON. Riwayat pembelian dapat tetap tercatat pada Google Play sesuai kebijakannya.</li>
+            </ul>
+          </section>
+          <section class="legal-section" id="disclaimer">
+            <h2 data-i18n="terms_s5_title">5. Batasan Tanggung Jawab &amp; Ketersediaan</h2>
+            <p data-i18n="terms_s5_body">Chara AI disediakan sebagaimana tersedia. Kami tidak menjamin respons AI akurat, lengkap, aman untuk setiap tujuan, atau selalu tersedia. Layanan model, iklan, dan billing disediakan pihak ketiga dan dapat mengalami gangguan, perubahan, batas penggunaan, atau penghentian. Sejauh diizinkan hukum, developer tidak bertanggung jawab atas keputusan yang dibuat hanya berdasarkan respons AI atau gangguan yang berada di luar kendali wajar developer. Ketentuan ini tidak mengurangi hak konsumen yang tidak dapat dikesampingkan oleh hukum yang berlaku.</p>
+          </section>
+          <section class="legal-section" id="changes">
+            <h2 data-i18n="terms_s6_title">6. Perubahan Ketentuan &amp; Kontak</h2>
+            <p data-i18n="terms_s6_body">Ketentuan dapat diperbarui ketika aplikasi, fitur, atau kewajiban hukum berubah. Versi terbaru akan dimuat pada halaman ini beserta tanggal berlakunya. Saluran kontak resmi dan tautan Google Play akan diperbarui pada halaman ini saat peluncuran aplikasi.</p>
+          </section>
+          <a href="#top" class="legal-back-top" data-i18n="legal_back_top">Kembali ke atas</a>
+        </article>
+      </div>
+    </main>
+
+    <footer class="legal-footer">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-8">
+        <div class="legal-footer-links">
+          <a href="./about.html" data-i18n="legal_about">Tentang &amp; Arsitektur Lokal</a>
+          <a href="./privacy.html" data-i18n="legal_privacy">Kebijakan Privasi</a>
+          <a href="./terms.html" data-i18n="legal_terms">Ketentuan Layanan</a>
+          <a href="./app-ads.txt">app-ads.txt</a>
+        </div>
+        <p class="legal-footer-note" data-i18n="legal_footer_support">Saluran kontak resmi dan tautan Google Play akan diperbarui pada halaman ini saat peluncuran aplikasi.</p>
+        <p class="legal-copyright" data-i18n="footer_copyright">© 2026 Chara AI. Hak cipta dilindungi.</p>
+      </div>
+    </footer>
+  </body>
+</html>

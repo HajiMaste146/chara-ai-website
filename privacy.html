@@ -1,8 +1,117 @@
-﻿<!doctype html>
-<html lang="id" class="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0B0B0D"><title>Kebijakan Privasi Ã¢â‚¬â€- Chara AI</title>
-<script type="module" src="./src/scripts/main.js"></script></head>
-<body class="min-h-screen bg-surface text-on-surface font-body antialiased"><header class="border-b border-gold-border/20"><nav class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between"><a href="./index.html" class="font-headline text-title-lg text-gold-light">Chara AI</a><a href="./index.html" class="text-on-surface-muted hover:text-gold-light">Kembali ke beranda</a></nav></header>
-<main class="max-w-3xl mx-auto px-gutter-lg py-20"><span class="text-label-md text-gold-mid">CHARA AI Ã‚Â· INFORMASI</span><h1 class="mt-4 font-headline text-headline-lg-mobile md:text-headline-lg">Kebijakan Privasi</h1><p class="mt-6 text-body-lg text-on-surface-muted">Chara AI dirancang dengan pendekatan local-first. Percakapan dan data karakter disimpan pada perangkat; permintaan model memakai kunci API Anda sendiri.</p><p class="mt-10 text-body-sm text-on-surface-muted">Informasi lengkap akan tersedia pada tahap berikutnya.</p></main>
-<footer class="border-t border-gold-border/20 bg-surface-container/50"><div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-8 text-body-sm text-on-surface-muted">Ã‚Â© 2026 Chara AI Ã‚Â· <a href="./privacy.html">Privasi</a> Ã‚Â· <a href="./terms.html">Ketentuan</a> Ã‚Â· <a href="./about.html">Tentang</a></div></footer></body></html>
+<!doctype html>
+<html lang="id" class="dark">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B0B0D">
+    <script type="module" src="./src/scripts/main.js"></script>
+    <title>Kebijakan Privasi Chara AI</title>
+  </head>
+  <body data-page="privacy" class="min-h-screen bg-surface text-on-surface font-body antialiased">
+    <header id="top" class="legal-header">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="legal-header-top">
+          <a href="./index.html" class="legal-brand"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span><span data-i18n="legal_home">Kembali ke beranda</span></a>
+          <div class="flex items-center gap-3">
+            <span class="font-headline text-title-md text-gold-light">Chara AI</span>
+            <div class="language-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="language_group">
+              <button type="button" id="lang-id" class="language-button" aria-pressed="true" lang="id">ID</button>
+              <button type="button" id="lang-en" class="language-button" aria-pressed="false" lang="en">EN</button>
+            </div>
+          </div>
+        </div>
+        <nav class="legal-nav" aria-label="Navigasi dokumen" data-i18n-aria="legal_nav">
+          <a href="./about.html" class="legal-tab" data-i18n="legal_about">Tentang &amp; Arsitektur Lokal</a>
+          <a href="./privacy.html" class="legal-tab is-active" aria-current="page" data-i18n="legal_privacy">Kebijakan Privasi</a>
+          <a href="./terms.html" class="legal-tab" data-i18n="legal_terms">Ketentuan Layanan</a>
+        </nav>
+      </div>
+    </header>
 
+    <main class="max-w-7xl mx-auto w-full px-gutter-md md:px-page-margin py-10 md:py-16">
+      <div class="legal-layout">
+        <aside class="legal-toc" aria-labelledby="toc-heading">
+          <h2 id="toc-heading" class="legal-toc-heading" data-i18n="legal_toc">Daftar isi</h2>
+          <nav aria-label="Daftar isi" data-i18n-aria="legal_toc">
+            <a href="#overview" data-i18n="privacy_heading">Kebijakan Privasi &amp; Konteks AI</a>
+            <a href="#principles" data-i18n="privacy_s1_title">1. Ringkasan &amp; Prinsip Privasi</a>
+            <a href="#local-data" data-i18n="privacy_s2_title">2. Data Lokal</a>
+            <a href="#ai-processing" data-i18n="privacy_s3_title">3. Pemrosesan AI</a>
+            <a href="#third-party" data-i18n="privacy_s4_title">4. AdMob &amp; Google Play Billing</a>
+            <a href="#security-deletion" data-i18n="privacy_s5_title">5. Backup, Keamanan &amp; Penghapusan</a>
+            <a href="#changes-contact" data-i18n="privacy_s6_title">6. Perubahan &amp; Kontak</a>
+          </nav>
+        </aside>
+
+        <article class="legal-document-card">
+          <header class="legal-document-heading" id="overview">
+            <span class="legal-date" data-i18n="legal_effective">Berlaku sejak 10 Desember 2026</span>
+            <h1 data-i18n="privacy_heading">Kebijakan Privasi &amp; Konteks AI</h1>
+            <p data-i18n="privacy_intro">Kebijakan ini menjelaskan data yang tersimpan pada perangkat dan data yang dapat dikirim ke layanan pihak ketiga saat fitur digunakan. Ringkasan ini mengikuti rancangan aplikasi yang dijelaskan; pengungkapan Google Play Data Safety harus dicocokkan dengan versi aplikasi dan SDK yang benar-benar dirilis.</p>
+          </header>
+
+          <section class="legal-section" id="principles">
+            <h2 data-i18n="privacy_s1_title">1. Ringkasan &amp; Prinsip Privasi</h2>
+            <p data-i18n="privacy_s1_body">Chara AI tidak mengoperasikan server cloud untuk menyimpan obrolan, karakter, persona, atau API key pengguna. Konten tersebut disimpan secara lokal dan tidak dikirim ke server penyimpanan milik developer. Namun, ketika pengguna mengirim prompt ke penyedia AI atau memilih menonton iklan Rewarded, data terkait dikirim kepada penyedia tersebut sebagaimana dijelaskan di bawah.</p>
+          </section>
+          <section class="legal-section" id="local-data">
+            <h2 data-i18n="privacy_s2_title">2. Data yang Diproses Secara Lokal di Perangkat</h2>
+            <p data-i18n="privacy_s2_intro">Berdasarkan rancangan aplikasi, data berikut disimpan secara lokal:</p>
+            <ul class="legal-list">
+              <li data-i18n="privacy_s2_item1">Riwayat percakapan dan ringkasan memori.</li>
+              <li data-i18n="privacy_s2_item2">Profil karakter, aturan, dan persona.</li>
+              <li data-i18n="privacy_s2_item3">Preferensi aplikasi, termasuk pilihan bahasa.</li>
+              <li data-i18n="privacy_s2_item4">API key yang disimpan terenkripsi melalui Android Keystore.</li>
+              <li data-i18n="privacy_s2_item5">Saldo Koin dan status Pro yang disimpan terenkripsi pada perangkat; data ini tidak masuk backup JSON.</li>
+              <li data-i18n="privacy_s2_item6">Developer tidak dapat mengakses database lokal dari jarak jauh karena aplikasi tidak menyediakan server penyimpanan percakapan.</li>
+            </ul>
+          </section>
+          <section class="legal-section" id="ai-processing">
+            <h2 data-i18n="privacy_s3_title">3. Pemrosesan AI Pihak Ketiga (BYOK)</h2>
+            <p data-i18n="privacy_s3_body">Saat pengguna mengirim pesan, prompt karakter, instruksi, konteks percakapan, ringkasan memori sesi, dan pesan pengguna yang diperlukan untuk menghasilkan jawaban dikirim langsung dari perangkat ke penyedia AI yang dipilih, seperti Google Gemini API, menggunakan API key pengguna. Chara AI tidak meneruskan permintaan melalui server perantara. Pemrosesan, retensi, keamanan, dan penggunaan data oleh penyedia tersebut tunduk pada ketentuan serta kebijakan privasinya.</p>
+            <aside class="legal-notice"><span class="material-symbols-outlined" aria-hidden="true">info</span><p data-i18n="privacy_s3_gemini">Untuk Gemini API, perlakuan konten dapat berbeda menurut jenis layanan dan wilayah. Ketentuan Google yang berlaku saat halaman ini diperbarui menyatakan bahwa konten pada layanan/kuota tidak berbayar dapat digunakan untuk meningkatkan layanan Google dan dapat ditinjau oleh manusia. Pada layanan berbayar, Google menyatakan prompt dan respons tidak digunakan untuk meningkatkan produk, tetapi dapat dicatat sementara untuk keselamatan, keamanan, atau kewajiban hukum. Baca ketentuan terbaru sebelum mengirim data; hindari memasukkan data pribadi atau rahasia ke kuota tidak berbayar.</p></aside>
+          </section>
+          <section class="legal-section" id="third-party">
+            <h2 data-i18n="privacy_s4_title">4. Google AdMob &amp; Google Play Billing</h2>
+            <p data-i18n="privacy_s4_ads">Iklan Rewarded bersifat pilihan dan dapat memberikan +10 Koin setelah video diselesaikan. Jika Google Mobile Ads SDK digunakan, SDK dapat mengirim data seperti alamat IP, interaksi aplikasi (termasuk tayangan video), diagnostik, dan pengenal perangkat/akun seperti Advertising ID atau App Set ID untuk iklan, analitik, atau pencegahan penipuan. Data yang diproses bergantung pada versi SDK, konfigurasi, wilayah, dan pilihan pengguna. Periksa pengaturan privasi perangkat dan informasi Google AdMob.</p>
+            <p data-i18n="privacy_s4_billing">Pro Membership 14 hari (harga yang ditampilkan: Rp15.000 / 2 Minggu) diproses melalui Google Play Billing. Google Play menangani transaksi pembayaran sesuai ketentuan dan kebijakan privasinya. Chara AI menyimpan status fitur yang diperlukan secara lokal; detail transaksi dan pemrosesan pembayaran tunduk pada layanan Google Play.</p>
+            <div class="legal-reference-box">
+              <h3 data-i18n="privacy_refs_title">Informasi layanan pihak ketiga</h3>
+              <ul class="legal-reference-list">
+                <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" data-i18n="privacy_ref_google">Kebijakan Privasi Google</a></li>
+                <li><a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer" data-i18n="privacy_ref_gemini">Ketentuan Tambahan Gemini API</a></li>
+                <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer" data-i18n="privacy_ref_ads">Pengungkapan data Google Mobile Ads</a></li>
+                <li><a href="https://support.google.com/googleplay/android-developer/answer/10144311" target="_blank" rel="noopener noreferrer" data-i18n="privacy_ref_play">Kebijakan Data Pengguna Google Play</a></li>
+                <li><a href="https://support.google.com/googleplay/android-developer/answer/9858738" target="_blank" rel="noopener noreferrer" data-i18n="privacy_ref_billing">Kebijakan Pembayaran Google Play</a></li>
+              </ul>
+            </div>
+          </section>
+          <section class="legal-section" id="security-deletion">
+            <h2 data-i18n="privacy_s5_title">5. Backup, Keamanan &amp; Penghapusan Data</h2>
+            <p data-i18n="privacy_s5_backup">Backup JSON lokal dapat digunakan untuk mengekspor atau mengimpor data karakter, persona, dan percakapan yang didukung. Saldo Koin dan status Pro tidak termasuk di dalam backup. File ekspor berada di luar perlindungan sandbox aplikasi; perlakukan sebagai file sensitif dan simpan di lokasi yang aman.</p>
+            <p data-i18n="privacy_s5_security">API key dilindungi dengan Android Keystore dan data aplikasi disimpan lokal dalam database SQLite terenkripsi. Ketersediaan perlindungan perangkat keras bergantung pada kemampuan perangkat. Permintaan ke layanan AI dikirim melalui HTTPS, tetapi keamanan dan retensi setelah diterima ditentukan oleh penyedia layanan.</p>
+            <p data-i18n="privacy_s5_delete">Pengguna dapat menghapus riwayat obrolan atau menjalankan Reset Seluruh Data Lokal dari aplikasi. Reset menghapus data lokal aplikasi, termasuk data karakter, persona, percakapan, dan key tersimpan. Data yang telah dikirim ke penyedia pihak ketiga tunduk pada proses retensi dan penghapusan penyedia tersebut.</p>
+          </section>
+          <section class="legal-section" id="changes-contact">
+            <h2 data-i18n="privacy_s6_title">6. Perubahan Kebijakan &amp; Informasi Kontak</h2>
+            <p data-i18n="privacy_s6_body">Kebijakan ini dapat diperbarui jika fitur, SDK, praktik data, atau ketentuan hukum berubah. Tanggal berlaku menunjukkan versi saat ini. Saluran kontak resmi dan tautan Google Play akan diperbarui pada halaman ini saat peluncuran aplikasi. Informasi Google Play Data Safety akan diselaraskan dengan perilaku versi aplikasi dan SDK yang dirilis.</p>
+          </section>
+          <a href="#top" class="legal-back-top" data-i18n="legal_back_top">Kembali ke atas</a>
+        </article>
+      </div>
+    </main>
+
+    <footer class="legal-footer">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-8">
+        <div class="legal-footer-links">
+          <a href="./about.html" data-i18n="legal_about">Tentang &amp; Arsitektur Lokal</a>
+          <a href="./privacy.html" data-i18n="legal_privacy">Kebijakan Privasi</a>
+          <a href="./terms.html" data-i18n="legal_terms">Ketentuan Layanan</a>
+          <a href="./app-ads.txt">app-ads.txt</a>
+        </div>
+        <p class="legal-footer-note" data-i18n="legal_footer_support">Saluran kontak resmi dan tautan Google Play akan diperbarui pada halaman ini saat peluncuran aplikasi.</p>
+        <p class="legal-copyright" data-i18n="footer_copyright">© 2026 Chara AI. Hak cipta dilindungi.</p>
+      </div>
+    </footer>
+  </body>
+</html>

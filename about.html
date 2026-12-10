@@ -1,8 +1,85 @@
-﻿<!doctype html>
-<html lang="id" class="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0B0B0D"><title>Tentang Chara AI Ã¢â‚¬â€- Chara AI</title>
-<script type="module" src="./src/scripts/main.js"></script></head>
-<body class="min-h-screen bg-surface text-on-surface font-body antialiased"><header class="border-b border-gold-border/20"><nav class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between"><a href="./index.html" class="font-headline text-title-lg text-gold-light">Chara AI</a><a href="./index.html" class="text-on-surface-muted hover:text-gold-light">Kembali ke beranda</a></nav></header>
-<main class="max-w-3xl mx-auto px-gutter-lg py-20"><span class="text-label-md text-gold-mid">CHARA AI Ã‚Â· INFORMASI</span><h1 class="mt-4 font-headline text-headline-lg-mobile md:text-headline-lg">Tentang Chara AI</h1><p class="mt-6 text-body-lg text-on-surface-muted">Chara AI (Character + Roleplay + AI) adalah aplikasi Android untuk roleplay dan asisten chat dengan penyimpanan lokal, memori terisolasi per karakter dan persona, serta model BYOK.</p><p class="mt-10 text-body-sm text-on-surface-muted">Informasi lengkap akan tersedia pada tahap berikutnya.</p></main>
-<footer class="border-t border-gold-border/20 bg-surface-container/50"><div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin py-8 text-body-sm text-on-surface-muted">Ã‚Â© 2026 Chara AI Ã‚Â· <a href="./privacy.html">Privasi</a> Ã‚Â· <a href="./terms.html">Ketentuan</a> Ã‚Â· <a href="./about.html">Tentang</a></div></footer></body></html>
+<!doctype html>
+<html lang="id" class="dark">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B0B0D">
+    <script type="module" src="./src/scripts/main.js"></script>
+    <title>Tentang Chara AI &amp; Arsitektur Lokal</title>
+  </head>
+  <body data-page="about" class="min-h-screen bg-surface text-on-surface font-body antialiased">
+    <header id="top" class="legal-header">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="legal-header-top">
+          <a href="./index.html" class="legal-brand"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span><span data-i18n="legal_home">Kembali ke beranda</span></a>
+          <div class="flex items-center gap-3">
+            <span class="font-headline text-title-md text-gold-light">Chara AI</span>
+            <div class="language-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="language_group">
+              <button type="button" id="lang-id" class="language-button" aria-pressed="true" lang="id">ID</button>
+              <button type="button" id="lang-en" class="language-button" aria-pressed="false" lang="en">EN</button>
+            </div>
+          </div>
+        </div>
+        <nav class="legal-nav" aria-label="Navigasi dokumen" data-i18n-aria="legal_nav">
+          <a href="./about.html" class="legal-tab is-active" aria-current="page" data-i18n="legal_about">Tentang &amp; Arsitektur Lokal</a>
+          <a href="./privacy.html" class="legal-tab" data-i18n="legal_privacy">Kebijakan Privasi</a>
+          <a href="./terms.html" class="legal-tab" data-i18n="legal_terms">Ketentuan Layanan</a>
+        </nav>
+      </div>
+    </header>
 
+    <main class="max-w-7xl mx-auto w-full px-gutter-md md:px-page-margin py-10 md:py-16">
+      <div class="legal-layout">
+        <aside class="legal-toc" aria-labelledby="toc-heading">
+          <h2 id="toc-heading" class="legal-toc-heading" data-i18n="legal_toc">Daftar isi</h2>
+          <nav aria-label="Daftar isi" data-i18n-aria="legal_toc">
+            <a href="#overview" data-i18n="about_toc_intro">Gambaran umum</a>
+            <a href="#local-storage" data-i18n="about_s1_title">1. Penyimpanan 100% Local-First</a>
+            <a href="#memory-isolation" data-i18n="about_s2_title">2. Isolasi Memori Ketat</a>
+            <a href="#byok-keystore" data-i18n="about_s3_title">3. BYOK &amp; Android Keystore</a>
+            <a href="#user-control" data-i18n="about_s4_title">4. Kontrol Pengguna</a>
+          </nav>
+        </aside>
+
+        <article class="legal-document-card">
+          <header class="legal-document-heading" id="overview">
+            <span class="legal-date" data-i18n="legal_effective">Berlaku sejak 10 Desember 2026</span>
+            <h1 data-i18n="about_heading">Tentang Chara AI &amp; Arsitektur Local-First</h1>
+            <p data-i18n="about_intro">Chara AI (Character + Roleplay + AI) adalah aplikasi Android untuk roleplay karakter dan asisten percakapan AI. Aplikasi ini dirancang agar cerita, karakter, dan persona tetap berada dalam kendali pengguna.</p>
+          </header>
+
+          <section class="legal-section" id="local-storage">
+            <h2 data-i18n="about_s1_title">1. Penyimpanan 100% Local-First</h2>
+            <p data-i18n="about_s1_body">Riwayat percakapan, profil karakter, persona, dan ringkasan memori disimpan dalam database SQLite terenkripsi di perangkat. Developer tidak mengoperasikan server untuk menyimpan data percakapan. Pengguna dapat mengekspor dan mengimpor backup JSON secara lokal. File hasil ekspor dapat berisi informasi sensitif; simpan dan pindahkan dengan aman.</p>
+          </section>
+          <section class="legal-section" id="memory-isolation">
+            <h2 data-i18n="about_s2_title">2. Isolasi Memori Ketat (character_id, persona_id)</h2>
+            <p data-i18n="about_s2_body">Setiap riwayat dan ringkasan memori terkait dengan pasangan ID karakter dan persona. Saat persona atau karakter berganti, konteks percakapan pasangan lain tetap terpisah agar cerita tidak tercampur.</p>
+          </section>
+          <section class="legal-section" id="byok-keystore">
+            <h2 data-i18n="about_s3_title">3. BYOK &amp; Android Keystore</h2>
+            <p data-i18n="about_s3_body">BYOK (Bring Your Own Key) berarti pengguna menghubungkan API key Google Gemini miliknya sendiri. Key disimpan terenkripsi melalui Android Keystore; dukungan perlindungan perangkat keras bergantung pada perangkat. Saat pesan dikirim, permintaan AI dikirim langsung melalui HTTPS dari perangkat ke layanan AI yang dipilih, tanpa server perantara Chara AI. Ketentuan layanan penyedia tetap berlaku.</p>
+          </section>
+          <section class="legal-section" id="user-control">
+            <h2 data-i18n="about_s4_title">4. Kontrol Pengguna &amp; Dukungan Dwibahasa</h2>
+            <p data-i18n="about_s4_body">Pengguna dapat mengatur First Message, Memory, dan Aturan Karakter, atau memakai mode asisten AI serbaguna. Antarmuka tersedia dalam Bahasa Indonesia dan Inggris. Backup JSON membantu memindahkan data yang didukung; pengguna dapat menghapus riwayat atau memakai Reset Seluruh Data Lokal dari dalam aplikasi.</p>
+          </section>
+          <a href="#top" class="legal-back-top" data-i18n="legal_back_top">Kembali ke atas</a>
+        </article>
+      </div>
+    </main>
+
+    <footer class="legal-footer">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-8">
+        <div class="legal-footer-links">
+          <a href="./about.html" data-i18n="legal_about">Tentang &amp; Arsitektur Lokal</a>
+          <a href="./privacy.html" data-i18n="legal_privacy">Kebijakan Privasi</a>
+          <a href="./terms.html" data-i18n="legal_terms">Ketentuan Layanan</a>
+          <a href="./app-ads.txt">app-ads.txt</a>
+        </div>
+        <p class="legal-footer-note" data-i18n="legal_footer_support">Saluran kontak resmi dan tautan Google Play akan diperbarui pada halaman ini saat peluncuran aplikasi.</p>
+        <p class="legal-copyright" data-i18n="footer_copyright">© 2026 Chara AI. Hak cipta dilindungi.</p>
+      </div>
+    </footer>
+  </body>
+</html>
