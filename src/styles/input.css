@@ -16,13 +16,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .language-button { @apply rounded-full px-2.5 sm:px-3 py-1 font-label text-label-sm text-on-surface-muted transition-colors duration-state-change hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid; }
   .language-button.is-active { @apply border border-gold-border/30 bg-surface-container-high text-gold-light; }
   .button-primary { @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-gold-light to-gold-mid px-4 py-2.5 font-label text-label-md text-on-primary transition duration-150 hover:brightness-110 active:scale-[.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-light; }
-  .button-primary-large { @apply min-h-[50px] gap-2.5 rounded-2xl px-5 py-3.5 text-label-lg; }
-  .button-secondary { @apply inline-flex items-center justify-center rounded-2xl border border-gold-border/40 bg-surface-container text-gold-light transition-colors hover:border-gold-border hover:bg-surface-container-high; }
+  .button-primary-large { @apply min-h-[42px] gap-2 px-4 py-2.5 rounded-xl text-[13px] md:min-h-[50px] md:rounded-2xl lg:gap-2.5 lg:px-5 lg:py-3.5 lg:text-label-lg; }
+  .button-secondary { @apply inline-flex items-center justify-center rounded-xl border border-gold-border/40 bg-surface-container text-gold-light transition-colors hover:border-gold-border hover:bg-surface-container-high md:rounded-2xl; }
   .menu-toggle { @apply inline-flex h-10 w-10 items-center justify-center rounded-full border border-gold-border/30 bg-surface-container text-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid; }
   .mobile-menu { @apply border-t border-gold-border/15 bg-surface-container/95 px-gutter-lg py-4; }
   .mobile-menu:not(.hidden) { @apply flex flex-col gap-1; }
   .mobile-nav-link { @apply rounded-md px-3 py-3 font-label text-label-md text-on-surface-muted transition-colors hover:bg-surface-container-high hover:text-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid; }
-  .trust-chip { @apply inline-flex items-center gap-1.5 rounded-full border border-gold-border/20 bg-surface-container/75 px-3 py-1.5 font-label text-label-sm text-on-surface-muted; }
+  .trust-chip { @apply inline-flex items-center gap-1.5 rounded-full border border-gold-border/20 bg-surface-container/75 px-2.5 py-1 font-label text-[11px] text-on-surface-muted md:px-3 md:py-1.5 md:text-label-sm; }
   .trust-chip .material-symbols-outlined { @apply text-gold-mid; }
   .brand-logo { @apply shrink-0 bg-surface-container object-cover; }
   .legal-wordmark { @apply inline-flex items-center gap-2; }
@@ -31,24 +31,26 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .hero-phones { gap: clamp(.25rem, 2vw, 1rem); }
   .phone-frame { @apply overflow-hidden rounded-[1.4rem] border border-gold-border/45 bg-surface-container p-1.5 shadow-2xl; aspect-ratio: 720 / 1640; box-shadow: inset 0 0 18px rgb(245 210 122 / .1), 0 24px 64px rgb(0 0 0 / .52); }
   .phone-frame img { @apply block h-full w-full rounded-[1rem] object-cover; aspect-ratio: 720 / 1640; }
-  .phone-frame-secondary { @apply w-[43%] -rotate-3 opacity-85; }
-  .phone-frame-primary { @apply w-[49%] rotate-2; }
+  .phone-frame-back { @apply z-10 w-[43%] -rotate-3 opacity-85; }
+  .phone-frame-front { @apply z-20 w-[49%] rotate-2; }
   .download-status { @apply max-w-prose rounded-md border border-gold-border/20 bg-surface-container/60 px-4 py-3; }
-  .eyebrow { @apply font-label text-label-sm uppercase tracking-[.16em] text-gold-mid; }
-  .section-heading { @apply font-headline text-headline-lg-mobile text-on-surface text-balance md:text-headline-lg; }
-  .feature-card { @apply flex h-full flex-col items-start gap-4 rounded-lg border border-gold-border/25 bg-surface-container p-6 transition duration-200 hover:-translate-y-1 hover:border-gold-border/50 hover:bg-surface-container-high sm:p-8; }
-  .feature-icon { @apply flex h-12 w-12 items-center justify-center rounded-md border border-gold-border/30 bg-surface-container-high text-headline-md text-gold-mid; }
-  .feature-title { @apply font-headline text-headline-md text-on-surface; }
-  .feature-copy { @apply font-body text-body-md leading-relaxed text-on-surface-muted; }
-  .economy-card { @apply flex h-full flex-col items-start gap-4 rounded-lg border border-gold-border/25 bg-surface-container p-6 sm:p-7; }
+  .eyebrow { @apply font-label text-[10px] uppercase tracking-[.16em] text-gold-mid sm:text-label-sm; }
+  .section-heading { @apply font-headline text-[1.3rem] leading-[1.25] text-on-surface text-balance sm:text-2xl lg:text-4xl; }
+  .mobile-card-carousel { @apply -mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-3 md:mx-0 md:grid md:overflow-visible md:px-0 md:pb-0; scrollbar-width: none; }
+  .mobile-card-carousel::-webkit-scrollbar { display: none; }
+  .feature-card { @apply flex h-full w-[74%] max-w-[265px] shrink-0 snap-start flex-col items-start gap-3 rounded-2xl border border-gold-border/25 bg-surface-container p-4 transition duration-200 hover:-translate-y-1 hover:border-gold-border/50 hover:bg-surface-container-high md:w-auto md:max-w-none md:gap-4 md:rounded-lg md:p-6 lg:p-8; }
+  .feature-icon { @apply flex h-9 w-9 items-center justify-center rounded-md border border-gold-border/30 bg-surface-container-high text-[18px] text-gold-mid md:h-12 md:w-12 md:text-headline-md; }
+  .feature-title { @apply font-headline text-[15px] font-semibold leading-snug text-on-surface sm:text-lg lg:text-headline-md; }
+  .feature-copy { @apply font-body text-[12.5px] leading-relaxed text-on-surface-muted sm:text-sm lg:text-body-md; }
+  .economy-card { @apply flex h-full w-[74%] max-w-[265px] shrink-0 snap-start flex-col items-start gap-3 rounded-2xl border border-gold-border/25 bg-surface-container p-4 md:w-auto md:max-w-none md:gap-4 md:rounded-lg md:p-6 lg:p-7; }
   .economy-card-pro { @apply border-gold-border/55 bg-gradient-to-b from-surface-container-high to-surface-container; }
-  .economy-icon { @apply flex h-11 w-11 items-center justify-center rounded-full border border-gold-border/30 bg-surface-container-high text-title-lg text-gold-mid; }
+  .economy-icon { @apply flex h-9 w-9 items-center justify-center rounded-full border border-gold-border/30 bg-surface-container-high text-[18px] text-gold-mid md:h-11 md:w-11 md:text-title-lg; }
   .economy-label { @apply font-label text-label-sm uppercase tracking-wider text-on-surface-muted; }
-  .economy-title { @apply font-headline text-title-lg text-on-surface; }
+  .economy-title { @apply font-headline text-[15px] font-semibold leading-snug text-on-surface sm:text-lg lg:text-title-lg; }
   .economy-price { @apply font-headline text-headline-md text-gold-light; }
   .economy-unlimited { @apply flex items-center gap-2 font-label text-label-md text-gold-light; }
   .economy-unlimited span:first-child { @apply text-2xl; }
-  .economy-copy { @apply font-body text-body-md leading-relaxed text-on-surface-muted; }
+  .economy-copy { @apply font-body text-[12.5px] leading-relaxed text-on-surface-muted sm:text-sm lg:text-body-md; }
   .economy-note { @apply flex items-start gap-2 rounded-md border border-gold-border/20 bg-surface-container/80 p-4 font-body text-body-sm leading-relaxed text-on-surface-muted; }
   .economy-note .material-symbols-outlined { @apply shrink-0 text-gold-mid; }
   .faq-item { @apply overflow-hidden rounded-lg border border-gold-border/25 bg-surface-container transition-colors duration-150 open:border-gold-border/40; }
@@ -98,10 +100,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .legal-copyright { @apply mt-5 border-t border-gold-border/15 pt-5 font-body text-body-sm text-on-surface-muted; }
 }
 
-@media (max-width: 639px) {
-  .hero-phones { @apply relative min-h-0; height: auto; }
-  .phone-frame-secondary { @apply absolute left-[2%] top-1/2 z-0 w-[42%]; transform: translateY(-50%) rotate(-7deg); }
-  .phone-frame-primary { @apply relative z-10 w-[min(66vw,245px)]; }
+@media (max-width: 1023px) {
+  .hero-phones { @apply relative h-[270px] min-h-0 sm:h-[280px]; }
+  .phone-frame-back { @apply absolute left-[calc(50%-130px)] top-1/2 z-10 w-[145px]; height: 278px; transform: translateY(-50%) rotate(-7deg); }
+  .phone-frame-front { @apply absolute left-[calc(50%-40px)] top-1/2 z-20 w-[145px]; height: 278px; transform: translateY(-50%) rotate(3deg); }
 }
 
 @media (prefers-reduced-motion: reduce) {

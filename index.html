@@ -95,16 +95,16 @@
       </header>
 
       <main id="top" class="flex-1">
-        <section class="relative pt-14 pb-20 md:pt-20 md:pb-28 overflow-hidden">
+        <section class="relative pt-8 pb-10 sm:pt-10 sm:pb-16 lg:pt-20 lg:pb-28 overflow-hidden">
           <div aria-hidden="true" class="pointer-events-none absolute -top-10 right-0 w-full max-w-2xl h-full bg-gradient-radial from-gold-mid/15 via-gold-deep/5 to-transparent blur-3xl opacity-70"></div>
           <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-gutter-xl items-center">
-            <div class="lg:col-span-6 flex flex-col items-center text-center lg:items-start lg:text-left gap-4 lg:gap-gutter-lg relative z-10">
-              <span class="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 rounded-full bg-surface-container border border-gold-border/35 text-gold-light text-[11px] sm:text-xs font-label">
+            <div class="order-last lg:order-first lg:col-span-6 flex flex-col items-center text-center lg:items-start lg:text-left gap-4 lg:gap-gutter-lg relative z-10">
+              <span class="inline-flex items-center gap-2 px-2.5 py-1 sm:px-3 sm:py-1.5 lg:px-4 rounded-full bg-surface-container border border-gold-border/35 text-gold-light text-[10.5px] sm:text-xs lg:text-label-md font-label">
                 <span class="material-symbols-outlined" aria-hidden="true">auto_awesome</span>
                 <span data-i18n="hero_badge">Roleplay AI &amp; asisten pintar untuk Android</span>
               </span>
-              <h1 class="font-display text-[1.9rem] leading-[1.16] sm:text-4xl lg:text-[3.35rem] lg:leading-[1.1] text-on-surface text-balance" data-i18n="hero_title">Hidupkan karakter. Kendalikan ceritamu. Jaga privasimu.</h1>
-              <p class="font-body text-body-lg text-on-surface-muted max-w-prose text-pretty" data-i18n="hero_subtitle">Chara AI menggabungkan roleplay karakter dan asisten AI dalam satu aplikasi Android. Karakter, persona, dan percakapan tersimpan lokal di perangkat, sementara model AI memakai API key Gemini milikmu sendiri.</p>
+              <h1 class="font-display text-[1.45rem] leading-[1.2] sm:text-3xl lg:text-[3.25rem] lg:leading-[1.1] text-on-surface text-balance" data-i18n="hero_title">Hidupkan karakter. Kendalikan ceritamu. Jaga privasimu.</h1>
+              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted max-w-prose text-pretty" data-i18n="hero_subtitle">Chara AI menggabungkan roleplay karakter dan asisten AI dalam satu aplikasi Android. Karakter, persona, dan percakapan tersimpan lokal di perangkat, sementara model AI memakai API key Gemini milikmu sendiri.</p>
               <div class="hero-download-actions flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mt-2 lg:mt-0">
                 <a href="#download-status" data-app-link="apk" class="button-primary button-primary-large">
                   <span class="material-symbols-outlined" aria-hidden="true">download</span>
@@ -123,13 +123,13 @@
               </div>
             </div>
 
-            <div class="lg:col-span-6 relative flex items-center justify-center py-8 px-2 sm:px-6">
+            <div class="order-first lg:order-last lg:col-span-6 relative flex items-center justify-center py-3 sm:py-5 lg:py-8 px-2 sm:px-6">
               <div aria-hidden="true" class="phone-glow absolute inset-0"></div>
               <div class="hero-phones relative z-10 flex items-center justify-center w-full max-w-lg">
-                <figure class="phone-frame phone-frame-secondary">
+                <figure class="phone-frame phone-frame-back">
                   <img src="./assets/screen-beranda.jpg" alt="Beranda Chara AI dengan daftar karakter" data-i18n-alt="hero_phone_home_alt" loading="lazy">
                 </figure>
-                <figure class="phone-frame phone-frame-primary">
+                <figure class="phone-frame phone-frame-front">
                   <img src="./assets/screen-obrolan.jpg" alt="Ruang obrolan Chara AI dengan konteks persona terisolasi" data-i18n-alt="hero_phone_chat_alt" fetchpriority="high">
                 </figure>
               </div>
@@ -137,14 +137,14 @@
           </div>
         </section>
 
-        <section id="features" class="py-16 md:py-section border-t border-gold-border/15 scroll-mt-24">
-          <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-10 md:gap-12">
+        <section id="features" class="py-10 sm:py-16 lg:py-24 border-t border-gold-border/15 scroll-mt-24">
+          <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-6 sm:gap-10 lg:gap-12">
             <div class="max-w-3xl flex flex-col gap-gutter-sm">
               <p class="eyebrow" data-i18n="features_eyebrow">Dirancang untuk rasa aman dan cerita yang mendalam</p>
               <h2 class="section-heading" data-i18n="features_heading">Cerita dan kendali tetap di tanganmu</h2>
-              <p class="font-body text-body-lg text-on-surface-muted text-pretty" data-i18n="features_intro">Dari penyimpanan lokal sampai memori per persona, setiap bagian Chara AI dibuat agar pengalaman AI terasa personal tanpa melepas kendali atas datamu.</p>
+              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted text-pretty" data-i18n="features_intro">Dari penyimpanan lokal sampai memori per persona, setiap bagian Chara AI dibuat agar pengalaman AI terasa personal tanpa melepas kendali atas datamu.</p>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <div class="mobile-card-carousel md:grid md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
               <article class="feature-card">
                 <div class="feature-icon"><span class="material-symbols-outlined" aria-hidden="true">database</span></div>
                 <h3 class="feature-title" data-i18n="feature_local_title">Arsitektur Local-First &amp; Backup JSON</h3>
@@ -169,15 +169,15 @@
           </div>
         </section>
 
-        <section id="coins-pro" class="py-16 md:py-section border-t border-gold-border/15 relative scroll-mt-24">
+        <section id="coins-pro" class="py-10 sm:py-16 lg:py-24 border-t border-gold-border/15 relative scroll-mt-24">
           <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 top-0 h-96 bg-gradient-radial from-gold-mid/10 to-transparent"></div>
-          <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-10 md:gap-12 relative">
+          <div class="max-w-7xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-6 sm:gap-10 lg:gap-12 relative">
             <div class="max-w-3xl flex flex-col gap-gutter-sm">
               <p class="eyebrow" data-i18n="coins_eyebrow">Pilihan yang transparan</p>
               <h2 class="section-heading" data-i18n="coins_heading">Mulai gratis. Pilih cara lanjutmu.</h2>
-              <p class="font-body text-body-lg text-on-surface-muted" data-i18n="coins_intro">Koin dan Pro mengatur kuota akses fitur di aplikasi Chara AI. Keduanya terpisah dari kuota maupun biaya API key BYOK yang ditentukan penyedia model.</p>
+              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-lg text-on-surface-muted" data-i18n="coins_intro">Koin dan Pro mengatur kuota akses fitur di aplikasi Chara AI. Keduanya terpisah dari kuota maupun biaya API key BYOK yang ditentukan penyedia model.</p>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <div class="mobile-card-carousel md:grid md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
               <article class="economy-card">
                 <div class="economy-icon"><span class="material-symbols-outlined" aria-hidden="true">redeem</span></div>
                 <p class="economy-label" data-i18n="coins_starter_label">Saldo awal</p>
@@ -203,12 +203,12 @@
           </div>
         </section>
 
-        <section id="faq" class="py-16 md:py-section border-t border-gold-border/15 scroll-mt-24">
-          <div class="max-w-4xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-10">
+        <section id="faq" class="py-10 sm:py-16 lg:py-24 border-t border-gold-border/15 scroll-mt-24">
+          <div class="max-w-4xl mx-auto px-gutter-lg md:px-page-margin flex flex-col gap-6 sm:gap-10">
             <div class="flex flex-col gap-gutter-sm text-center items-center">
               <p class="eyebrow" data-i18n="faq_eyebrow">Jawaban yang kamu cari</p>
               <h2 class="section-heading" data-i18n="faq_heading">Pertanyaan yang sering diajukan</h2>
-              <p class="font-body text-body-md text-on-surface-muted max-w-xl" data-i18n="faq_intro">Kenali cara kerja penyimpanan lokal, privasi, BYOK, dan pilihan akses di Chara AI.</p>
+              <p class="font-body text-[13px] leading-relaxed sm:text-base lg:text-body-md text-on-surface-muted max-w-xl" data-i18n="faq_intro">Kenali cara kerja penyimpanan lokal, privasi, BYOK, dan pilihan akses di Chara AI.</p>
             </div>
             <div class="flex flex-col gap-gutter-md" data-faq-list>
               <details class="faq-item" open>
