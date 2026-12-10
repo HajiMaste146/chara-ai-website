@@ -5,6 +5,7 @@
 - [Ringkasan gabungan PHASE 01–09 — plan 1](<PHASE 01-09 plan 1.md>)
 - [Laporan PHASE 10](PHASE_10.md) — pembaruan copy, fitur, panduan API Key, dan isi Paket Pro.
 - [Laporan PHASE 11](PHASE_11.md) — sinkronisasi klaim website dengan implementasi aplikasi dan tautan APK langsung.
+- [Laporan PHASE 12](PHASE_12.md) — migrasi unduhan APK ke GitHub Releases.
 
 ## Deployment
 
@@ -16,8 +17,8 @@ Sebelum rilis, bangun website dengan `npm run build` lalu publikasikan isi `dist
 
 Edit [`src/scripts/links.js`](../src/scripts/links.js), bukan HTML:
 
-- Isi `APP_LINKS.apkDriveUrl` dengan URL unduhan langsung untuk file APK resmi Google Drive (bukan URL folder).
+- Isi `APP_LINKS.apkReleaseUrl` dengan URL asset APK GitHub Releases yang sudah diterbitkan.
 - Isi `APP_LINKS.playStoreUrl` dengan URL listing Google Play resmi.
-- Biarkan nilai tetap kosong sampai tujuan resmi tersedia; UI akan menampilkan pesan ketersediaan yang sudah dilokalisasi.
+- Pastikan asset rilis sudah tersedia sebelum mempublikasikan website. Biarkan tautan Play Store kosong sampai listing resminya tersedia.
 - Setelah perubahan, jalankan `npm run build` dan periksa kedua CTA serta output `dist/`.
 

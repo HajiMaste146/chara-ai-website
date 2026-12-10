@@ -134,7 +134,7 @@ document.querySelectorAll('[data-carousel]').forEach((carousel) => {
 });
 
 const downloadStatus = document.getElementById('download-status');
-const configuredLinks = { apk: APP_LINKS.apkDriveUrl, play: APP_LINKS.playStoreUrl };
+const configuredLinks = { apk: APP_LINKS.apkReleaseUrl, play: APP_LINKS.playStoreUrl };
 
 document.querySelectorAll('[data-app-link]').forEach((link) => {
   const url = configuredLinks[link.dataset.appLink]?.trim();
