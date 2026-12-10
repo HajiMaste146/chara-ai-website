@@ -140,8 +140,12 @@ document.querySelectorAll('[data-app-link]').forEach((link) => {
   const url = configuredLinks[link.dataset.appLink]?.trim();
   if (url) {
     link.href = url;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
+    if (link.dataset.appLink === 'apk') {
+      link.download = 'Chara-AI-v1.0.2-release.apk';
+    } else {
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    }
     return;
   }
 
