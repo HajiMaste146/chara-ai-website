@@ -16,8 +16,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .language-button { @apply rounded-full px-2.5 sm:px-3 py-1 font-label text-label-sm text-on-surface-muted transition-colors duration-state-change hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid; }
   .language-button.is-active { @apply border border-gold-border/30 bg-surface-container-high text-gold-light; }
   .button-primary { @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-gold-light to-gold-mid px-4 py-2.5 font-label text-label-md text-on-primary transition duration-150 hover:brightness-110 active:scale-[.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-light; }
-  .button-primary-large { @apply gap-2.5 px-5 py-3.5 text-label-lg; }
-  .button-secondary { @apply inline-flex items-center justify-center border border-gold-border/40 bg-surface-container text-gold-light transition-colors hover:border-gold-border hover:bg-surface-container-high; }
+  .button-primary-large { @apply min-h-[50px] gap-2.5 rounded-2xl px-5 py-3.5 text-label-lg; }
+  .button-secondary { @apply inline-flex items-center justify-center rounded-2xl border border-gold-border/40 bg-surface-container text-gold-light transition-colors hover:border-gold-border hover:bg-surface-container-high; }
   .menu-toggle { @apply inline-flex h-10 w-10 items-center justify-center rounded-full border border-gold-border/30 bg-surface-container text-gold-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-mid; }
   .mobile-menu { @apply border-t border-gold-border/15 bg-surface-container/95 px-gutter-lg py-4; }
   .mobile-menu:not(.hidden) { @apply flex flex-col gap-1; }
@@ -96,6 +96,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .legal-footer-links a { @apply font-body text-body-sm text-on-surface-muted transition-colors hover:text-gold-light; }
   .legal-footer-note { @apply mt-5 max-w-3xl font-body text-body-sm leading-relaxed text-on-surface-muted; }
   .legal-copyright { @apply mt-5 border-t border-gold-border/15 pt-5 font-body text-body-sm text-on-surface-muted; }
+}
+
+@media (max-width: 639px) {
+  .hero-phones { @apply relative min-h-0; height: auto; }
+  .phone-frame-secondary { @apply absolute left-[2%] top-1/2 z-0 w-[42%]; transform: translateY(-50%) rotate(-7deg); }
+  .phone-frame-primary { @apply relative z-10 w-[min(66vw,245px)]; }
 }
 
 @media (prefers-reduced-motion: reduce) {
