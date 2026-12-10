@@ -28,6 +28,10 @@ export const translations = {
     trust_memory: 'Memori terisolasi',
     trust_label: 'Pilar privasi Chara AI',
     mockup_label: 'Pratinjau layar aplikasi Chara AI',
+    brand_logo_alt: 'Logo Chara AI',
+    footer_logo_alt: 'Logo Chara AI',
+    hero_phone_rewards_alt: 'Layar Koin dan Pro Chara AI di Android',
+    hero_phone_home_alt: 'Beranda Chara AI dengan karakter AI dan kolom pencarian',
     features_eyebrow: 'Dirancang untuk rasa aman dan cerita yang mendalam',
     features_heading: 'Cerita dan kendali tetap di tanganmu',
     features_intro: 'Dari penyimpanan lokal sampai memori per persona, setiap bagian Chara AI dibuat agar pengalaman AI terasa personal tanpa melepas kendali atas datamu.',
@@ -173,6 +177,10 @@ export const translations = {
     trust_memory: 'Isolated memory',
     trust_label: 'Chara AI privacy pillars',
     mockup_label: 'Preview of Chara AI app screens',
+    brand_logo_alt: 'Chara AI logo',
+    footer_logo_alt: 'Chara AI logo',
+    hero_phone_rewards_alt: 'Chara AI Coins and Pro screen on Android',
+    hero_phone_home_alt: 'Chara AI home screen with AI characters and a search bar',
     features_eyebrow: 'Built for peace of mind and deeper stories',
     features_heading: 'Your stories and choices stay yours',
     features_intro: 'From on-device storage to persona-specific memory, Chara AI is designed to make AI feel personal while keeping you in control of your data.',
@@ -307,6 +315,10 @@ export function applyLanguage(language) {
   document.querySelectorAll('[data-i18n-aria]').forEach((element) => {
     const key = element.dataset.i18nAria;
     if (Object.hasOwn(dictionary, key)) element.setAttribute('aria-label', dictionary[key]);
+  });
+  document.querySelectorAll('[data-i18n-alt]').forEach((element) => {
+    const key = element.dataset.i18nAlt;
+    if (Object.hasOwn(dictionary, key)) element.setAttribute('alt', dictionary[key]);
   });
 
   for (const code of ['id', 'en']) {

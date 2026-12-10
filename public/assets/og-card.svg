@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Chara AI — Character + Roleplay + AI</title>
+  <desc id="desc">Local-first, BYOK, privacy-focused AI character roleplay for Android.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5D27A"/>
+      <stop offset="1" stop-color="#D4AF37"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="46%" r="62%">
+      <stop offset="0" stop-color="#D4AF37" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#0B0B0D" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#F5D27A" opacity=".16"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0B0B0D"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1198" height="628" fill="url(#dots)" opacity=".56"/>
+  <rect x="28" y="28" width="1144" height="574" rx="30" fill="none" stroke="#D4AF37" stroke-opacity=".34" stroke-width="2"/>
+  <path d="M30 114V58Q30 30 58 30h64M1078 30h64q28 0 28 28v56M30 516v56q0 28 28 28h64m956 0h64q28 0 28-28v-56" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+
+  <g transform="translate(126 187)">
+    <rect width="74" height="74" rx="20" fill="#141317" stroke="#D4AF37" stroke-opacity=".72" stroke-width="2"/>
+    <path d="m37 10 6.1 18.2L61 34.4l-17.9 6.1L37 59l-6.1-18.5L13 34.4l17.9-6.2L37 10Z" fill="url(#gold)"/>
+    <circle cx="57" cy="17" r="3.5" fill="#F5D27A"/>
+  </g>
+
+  <text x="126" y="342" fill="#F5F5F7" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="700" letter-spacing="-3">Chara AI</text>
+  <text x="130" y="395" fill="#F5D27A" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="500" letter-spacing=".2">Character + Roleplay + AI</text>
+  <path d="M130 429h610" stroke="#D4AF37" stroke-opacity=".56" stroke-width="2"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.2">
+    <rect x="130" y="463" width="204" height="48" rx="24" fill="#141317" stroke="#D4AF37" stroke-opacity=".68"/>
+    <circle cx="154" cy="487" r="5" fill="#F5D27A"/>
+    <text x="170" y="493" fill="#F5D27A">LOCAL-FIRST</text>
+
+    <rect x="350" y="463" width="142" height="48" rx="24" fill="#141317" stroke="#D4AF37" stroke-opacity=".68"/>
+    <circle cx="374" cy="487" r="5" fill="#F5D27A"/>
+    <text x="390" y="493" fill="#F5D27A">BYOK</text>
+
+    <rect x="508" y="463" width="232" height="48" rx="24" fill="#141317" stroke="#D4AF37" stroke-opacity=".68"/>
+    <circle cx="532" cy="487" r="5" fill="#F5D27A"/>
+    <text x="548" y="493" fill="#F5D27A">PRIVACY-FOCUSED</text>
+  </g>
+
+  <g transform="translate(874 315)" fill="none" stroke="url(#gold)">
+    <circle r="144" stroke-opacity=".24" stroke-width="1.5"/>
+    <circle r="111" stroke-opacity=".3" stroke-width="1.5" stroke-dasharray="4 10"/>
+    <circle r="76" stroke-opacity=".48" stroke-width="2"/>
+    <path d="m0-56 17 40 43 16-43 16-17 40-16-40-41-16 41-16 16-40Z" fill="url(#gold)" stroke="none"/>
+    <circle cx="100" cy="-82" r="8" fill="#F5D27A" stroke="none"/>
+    <circle cx="-120" cy="57" r="5" fill="#D4AF37" stroke="none"/>
+    <circle cx="96" cy="104" r="4" fill="#F5D27A" stroke="none"/>
+  </g>
+
+  <text x="130" y="562" fill="#9E9EA7" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.4">AI CHARACTER ROLEPLAY FOR ANDROID</text>
+</svg>

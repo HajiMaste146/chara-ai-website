@@ -4,8 +4,10 @@
 
 html { scroll-behavior: smooth; }
 body { min-width: 320px; }
+html, body { max-width: 100%; }
 details > summary::-webkit-details-marker { display: none; }
 .material-symbols-outlined { font-family: 'Material Symbols Outlined'; font-weight: normal; font-style: normal; font-size: 1em; line-height: 1; letter-spacing: normal; text-transform: none; display: inline-block; white-space: nowrap; word-wrap: normal; direction: ltr; -webkit-font-feature-settings: 'liga'; -webkit-font-smoothing: antialiased; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid #F5D27A; outline-offset: 3px; }
 
 @layer components {
   .nav-link { @apply font-label text-label-md text-on-surface-muted transition-colors duration-state-change hover:text-gold-light focus-visible:text-gold-light focus-visible:outline-none; }
@@ -70,6 +72,7 @@ details > summary::-webkit-details-marker { display: none; }
   .legal-section h2 { @apply font-headline text-title-lg leading-snug text-gold-mid sm:text-headline-md; }
   .legal-section h3 { @apply font-headline text-title-md text-on-surface; }
   .legal-section p { @apply max-w-prose font-body text-body-md leading-relaxed text-on-surface/80; }
+  .legal-document-heading h1, .legal-section h2, .legal-section p, .legal-list { overflow-wrap: anywhere; }
   .legal-list { @apply ml-5 flex max-w-prose list-disc flex-col gap-2 font-body text-body-md leading-relaxed text-on-surface/80 marker:text-gold-mid; }
   .legal-notice { @apply flex items-start gap-3 rounded-md border border-gold-border/25 bg-surface-container-high/80 p-4; }
   .legal-notice > .material-symbols-outlined { @apply mt-0.5 shrink-0 text-gold-mid; }
