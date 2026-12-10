@@ -3,7 +3,6 @@
 ## Rencana
 
 - [Ringkasan gabungan PHASE 01–09 — plan 1](<PHASE 01-09 plan 1.md>)
-- [Arsip detail rencana v1](plans/v1/README.md) — indeks phase dan file sumber individual yang tetap dipertahankan.
 
 ## Deployment
 
