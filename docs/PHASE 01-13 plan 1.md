@@ -106,3 +106,11 @@ Catatan sumber lama merujuk indeks arsip yang tidak termasuk dokumen website yan
 - `flutter build apk --release --no-pub` tercatat lulus (exit code 0); APK berukuran 68.944.700 byte dan hanya disalin di bawah output build proyek Android. SHA-256 yang tercatat adalah `96E8174CFCB8CB190C1193CDEDB68AD8097FD29ABCFC99262BB4EEE72DDF6F17`.
 - GitHub CLI belum tersedia saat pemeriksaan; URL asset publik memberi 404 sehingga unggahan rilis masih menunggu publikasi manual. URL yang dikonfigurasi tidak boleh dianggap unduhan publik terverifikasi sebelum asset diunggah dan diperiksa.
 - Validasi website tercatat: `npm run build` lulus (exit code 0); tautan konfigurasi menuju GitHub Release dan tidak ada APK yang disalin ke repositori website.
+
+
+### PHASE 13 - Sinkronisasi informasi PHASE 32 aplikasi
+
+- Website diselaraskan dengan aplikasi Android PHASE 32 dalam Bahasa Indonesia dan English: login Google dan Guest, koin awal Guest 5 yang terikat perangkat, bonus Google +15 satu kali, debit 1 Koin per balasan sukses, iklan opsional +10 untuk Google, dan Pro Rp15.000 / 2 minggu untuk pesan AI tanpa batas selama 14 hari.
+- Kebijakan Hybrid diperjelas: karakter Private, chat, Memory, Persona, dan API Key BYOK tetap lokal; data akun/dompet/Pro dan karakter Public beserta avatarnya disimpan di cloud bila pengguna memilih publikasi.
+- Dokumen legal, FAQ, landing page, kamus ID/EN, dan metadata penawaran diselaraskan. Official links tetap dikelola melalui src/scripts/links.js; URL resmi tidak diganti dengan URL tebakan.
+- Validasi aktual PHASE 32: `npm run build` berhasil (exit code 0); Tailwind selesai dalam 3293ms, Vite membangun empat halaman produksi dalam 1.94s. Responsivitas menggunakan layout yang sudah ada; audit browser otomatis baru tidak dijalankan.
